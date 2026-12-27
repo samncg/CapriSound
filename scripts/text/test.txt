@@ -1,0 +1,72 @@
+en|neutral|I left the charger in the living room, right next to the blue lamp.
+en|neutral|The bus leaves at seven forty-five, so we should be out the door by half past.
+en|neutral|If it's too spicy, just stir in a little yogurt and it'll calm right down.
+en|happy|Guess what? The seeds we planted finally sprouted this morning!
+en|happy|I can't stop smiling, this is honestly the best day I've had in ages.
+en|excited|Oh my gosh, look, look! They're opening the doors, let's go!
+en|excited|We did it! I told you we could do it, didn't I tell you?
+en|sad|I kept your seat for you all evening, but you never came.
+en|sad|It's fine. I just thought things would be different this time.
+en|angry|No, you don't get to walk in here and pretend nothing happened!
+en|angry|How many times do I have to ask you to knock first?
+en|surprised|Wait, you drove four hours just to bring me soup?
+en|surprised|Huh? Since when do you know how to dance?
+en|scared|Did you hear that? Something just moved behind the curtain.
+en|scared|Please don't turn the lights off, not yet.
+en|tender|Come here. You don't have to say anything, just breathe with me for a minute.
+en|tender|You've been so brave today, and I'm really proud of you.
+en|teasing|Aww, did somebody forget their umbrella again? What would you do without me?
+en|teasing|Mhm, sure, you were just resting your eyes. For three whole hours.
+en|whisper|Shh, she's asleep. Let's go out the back so we don't wake her.
+en|sleepy|Mm, five more minutes. The blanket's finally warm.
+en|serious|Listen to me carefully, because I'm only going to explain this once.
+en|serious|There's no shame in starting over. What matters is that you don't give up on yourself.
+en|teasing|Ooh, look at you, all dressed up! So, who's the lucky person, hmm?
+ja|neutral|充電器なら、リビングの青いランプの横に置いてあるよ。
+ja|neutral|バスは七時四十五分だから、半には家を出ないとね。
+ja|neutral|辛すぎたら、ヨーグルトを少し混ぜるとまろやかになるよ。
+ja|happy|ねえ聞いて!この前植えた種、今朝やっと芽が出たの!
+ja|happy|なんだかずっとにやけちゃう。今日は本当にいい日だなあ。
+ja|excited|見て見て!扉が開いたよ、早く行こう!
+ja|excited|やったあ!だから言ったでしょ、絶対できるって!
+ja|sad|ずっと席を取って待ってたのに、来てくれなかったね。
+ja|sad|いいの。今度こそ違うって、勝手に期待してただけだから。
+ja|angry|何もなかったみたいな顔して入ってこないでよ!
+ja|angry|ノックしてって、何回言えばわかるの?
+ja|surprised|え、スープを届けるためだけに四時間も運転してきたの?
+ja|surprised|ええっ、いつから踊れるようになったの?
+ja|scared|ねえ、今の聞こえた?カーテンの後ろで何か動いたよ。
+ja|scared|お願い、まだ電気消さないで。
+ja|tender|おいで。何も言わなくていいから、一緒に深呼吸しよう。
+ja|tender|今日は本当によく頑張ったね。えらいよ。
+ja|teasing|あらら、また傘忘れたの?私がいないとだめなんだから。
+ja|teasing|ふうん、目を休めてただけねえ。三時間も?
+ja|whisper|しーっ、寝てるから。起こさないように裏口から出よう。
+ja|sleepy|うーん、あと五分だけ。やっと布団があったまったのに。
+ja|serious|よく聞いてね。説明するのは一回だけだから。
+ja|serious|やり直すのは恥ずかしいことじゃないよ。大事なのは、自分をあきらめないこと。
+ja|teasing|おっ、今日はずいぶんおしゃれだね。もしかして、デート?
+zh|neutral|充电器在客厅,就放在那盏蓝色台灯旁边。
+zh|neutral|车七点四十五开,我们七点半就得出门。
+zh|neutral|要是太辣了,拌一点酸奶进去就不那么冲了。
+zh|happy|你猜怎么着?我们种的种子今天早上终于发芽了!
+zh|happy|我一直在傻笑,今天真的是我最近最开心的一天。
+zh|excited|快看快看!门开了,我们冲啊!
+zh|excited|我们做到了!我就说能行吧,我是不是早就说过?
+zh|sad|我给你留了一晚上的位置,可你一直没来。
+zh|sad|没关系,我只是以为这次会不一样。
+zh|angry|你别装作什么都没发生就这么走进来!
+zh|angry|进来之前先敲门,我到底要说几遍?
+zh|surprised|等等,你开了四个小时的车,就为了给我送碗汤?
+zh|surprised|啊?你什么时候学会跳舞的?
+zh|scared|你听到了吗?窗帘后面好像有东西在动。
+zh|scared|求你了,先别关灯。
+zh|tender|过来吧,什么都不用说,跟我一起慢慢呼吸。
+zh|tender|你今天真的很勇敢,我为你骄傲。
+zh|teasing|哎呀,又忘带伞了吧?没有我你可怎么办呀。
+zh|teasing|嗯嗯,你只是闭目养神,一养就是三个小时。
+zh|whisper|嘘,她睡着了,我们从后门走,别吵醒她。
+zh|sleepy|嗯,再睡五分钟嘛,被窝好不容易才暖和起来。
+zh|serious|你仔细听好,这件事我只说一遍。
+zh|serious|重新开始并不丢人,重要的是,别放弃你自己。
+zh|teasing|哟,今天打扮得这么好看,是要去见谁呀?

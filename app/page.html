@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en" data-mood="neutral">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Capricorn</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 13v6M11 7v18M17 11v10M23 5v22M29 13v6' stroke='%23516b9e' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+/* One idea: the sound takes the colour of the mood. --h and --c are set per mood, everything coloured follows. */
+:root {
+  --h: 262; --c: .07;
+  --ground: #e6ebf1; --sheet: #f9fbfc; --ink: #1c2b40; --soft: #50607a; --line: #8391a6; --faint: #d2dae4; --bad: #a3271f;
+  --mood: #44598a; --mood: oklch(47% var(--c) var(--h)); --on-mood: #fff;
+  --ui: "Segoe UI Variable Text", "Segoe UI", system-ui, "Yu Gothic UI", "Microsoft YaHei UI", sans-serif;
+  --lines: Constantia, "Iowan Old Style", "Palatino Linotype", "Yu Mincho", "Hiragino Mincho ProN", "Songti SC", SimSun, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #17212f; --sheet: #202d3e; --ink: #e5ebf3; --soft: #a5b3c6; --line: #71829a; --faint: #35445a; --bad: #ffa79d;
+    --mood: #a9bdec; --mood: oklch(80% var(--c) var(--h)); --on-mood: #14202f;
+  }
+}
+[data-mood=auto] { --h: 250; --c: .03 } [data-mood=happy] { --h: 75; --c: .11 } [data-mood=excited] { --h: 45; --c: .14 } [data-mood=sad] { --h: 245; --c: .12 }
+[data-mood=angry] { --h: 25; --c: .17 } [data-mood=surprised] { --h: 320; --c: .15 } [data-mood=scared] { --h: 295; --c: .12 } [data-mood=tender] { --h: 5; --c: .11 }
+[data-mood=teasing] { --h: 350; --c: .16 } [data-mood=whisper] { --h: 200; --c: .06 } [data-mood=sleepy] { --h: 280; --c: .08 } [data-mood=serious] { --h: 160; --c: .07 }
+
+* { box-sizing: border-box; margin: 0 }
+body { background: var(--ground); color: var(--ink); font: 400 1rem/1.5 var(--ui); min-height: 100dvh; padding: clamp(1rem, 5vw, 3.5rem) clamp(.9rem, 4vw, 2rem) 3rem }
+main { max-width: 43rem; margin: 0 auto }
+h1 { font-size: 1rem; font-weight: 600; margin: 0 0 .9rem .15rem }
+[hidden] { display: none !important }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+:focus-visible { outline: 3px solid var(--mood); outline-offset: 2px }
+
+.card { background: var(--sheet); border-radius: 14px }
+.card:has(textarea:focus-visible) { outline: 3px solid var(--mood) }
+.sheet { padding: 1.1rem 1.25rem .5rem }
+.sheet label { display: block; color: var(--soft); font-size: .9rem }
+textarea { display: block; width: 100%; min-height: 8.5rem; max-height: 60vh; resize: none; border: 0; outline: 0; background: none; color: inherit; font: 400 1.4rem/1.55 var(--lines); padding: .35rem 0 .5rem }
+textarea:focus-visible { outline: 0 }
+::placeholder { color: var(--soft); opacity: 1 }
+
+.strip { padding: 0 1.25rem 1rem }
+canvas { display: block; width: 100%; height: 76px; border-top: 1px solid var(--faint) }
+.now { display: flex; gap: 1rem; justify-content: space-between; color: var(--soft); font-size: .9rem; min-height: 1.5em }
+.now output { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+#time { font-variant-numeric: tabular-nums; flex: none }
+
+.do { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: 1rem 0 1.9rem }
+button { font: 600 1rem/1 var(--ui); min-height: 2.9rem; padding: 0 1.15rem; border-radius: 9px; border: 1px solid var(--line); background: none; color: var(--ink); cursor: pointer }
+button:hover:not(:disabled) { border-color: var(--ink) }
+button:disabled { color: var(--soft); border-color: var(--faint); cursor: default }
+#speak { background: var(--mood); border-color: var(--mood); color: var(--on-mood); min-width: 8.2rem }
+#speak:hover { border-color: var(--ink) }
+.keys { color: var(--soft); font-size: .9rem }
+.say { background: var(--sheet); border-left: 4px solid var(--bad); border-radius: 0 8px 8px 0; padding: .7rem .9rem; margin: 0 0 1.5rem }
+.say:empty { display: none }
+
+fieldset { border: 0; padding: 0; margin: 0 0 1.4rem; min-width: 0 }
+legend { padding: 0; font-weight: 600; margin-bottom: .55rem }
+.picks { display: flex; flex-wrap: wrap; gap: .4rem }
+.picks label { position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .95rem; border-radius: 9px; background: var(--sheet); border: 1px solid transparent; cursor: pointer }
+.picks label:hover { border-color: var(--line) }
+.picks input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer }
+.picks label:has(:checked) { background: var(--mood); color: var(--on-mood) }
+.picks label:has(:focus-visible) { outline: 3px solid var(--mood); outline-offset: 2px }
+details { border-top: 1px solid var(--faint); padding-top: .4rem }
+summary { cursor: pointer; padding: .6rem 0; font-weight: 600; width: fit-content }
+.more { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: 1rem 1.4rem; padding: .3rem 0 1rem }
+.more label { display: block; font-size: .95rem; margin-bottom: .25rem }
+.more input { width: 100%; min-height: 2.75rem; padding: 0 .75rem; border: 1px solid var(--line); border-radius: 8px; background: var(--sheet); color: inherit; font: 1rem var(--ui); font-variant-numeric: tabular-nums }
+.more p { color: var(--soft); font-size: .875rem; margin-top: .3rem }
+.more button { min-height: 2.75rem; font-weight: 400; margin-top: .5rem }
+@media (max-width: 30rem) { .sheet, .strip { padding-inline: 1rem } textarea { font-size: 1.25rem } #speak { flex: 1 1 100% } #again, #save { flex: 1 } .keys { display: none } }
+@media (forced-colors: active) { .picks label:has(:checked) { outline: 3px solid Highlight } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Capricorn</h1>
+  <form id="form">
+    <div class="card">
+    <div class="sheet">
+      <label for="text">Text to speak, in English, Japanese or Chinese</label>
+      <textarea id="text" spellcheck="false" autofocus placeholder="Good morning. 今日も早いね。早餐想吃什么？"></textarea>
+    </div>
+    <div class="strip">
+      <canvas id="wave" role="img" aria-label="Picture of the sound. It fills in as the sound is made."></canvas>
+      <div class="now"><output id="line" aria-live="off"></output><span id="time"></span></div>
+    </div>
+    </div>
+    <div class="do">
+      <button id="speak" type="submit">Speak</button>
+      <button id="again" type="button" disabled>Play again</button>
+      <button id="save" type="button" disabled>Save WAV</button>
+      <span class="keys">Ctrl+Enter speaks, Esc stops</span>
+    </div>
+    <p class="say" id="say" role="alert"></p>
+    <p class="unseen" id="state" role="status"></p>
+
+    <fieldset>
+      <legend>Mood</legend>
+      <div class="picks" id="moods">
+        <label><input type="radio" name="mood" value="neutral" checked>Neutral</label>
+        <label><input type="radio" name="mood" value="happy">Happy</label>
+        <label><input type="radio" name="mood" value="excited">Excited</label>
+        <label><input type="radio" name="mood" value="tender">Tender</label>
+        <label><input type="radio" name="mood" value="teasing">Teasing</label>
+        <label><input type="radio" name="mood" value="surprised">Surprised</label>
+        <label><input type="radio" name="mood" value="sad">Sad</label>
+        <label><input type="radio" name="mood" value="angry">Angry</label>
+        <label><input type="radio" name="mood" value="scared">Scared</label>
+        <label><input type="radio" name="mood" value="whisper">Whisper</label>
+        <label><input type="radio" name="mood" value="sleepy">Sleepy</label>
+        <label><input type="radio" name="mood" value="serious">Serious</label>
+        <label><input type="radio" name="mood" value="auto">Not set</label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Language</legend>
+      <div class="picks">
+        <label><input type="radio" name="lang" value="auto" checked>Detect</label>
+        <label><input type="radio" name="lang" value="en">English</label>
+        <label lang="ja"><input type="radio" name="lang" value="ja">日本語</label>
+        <label lang="zh"><input type="radio" name="lang" value="zh">中文</label>
+      </div>
+    </fieldset>
+    <details>
+      <summary>Fine control</summary>
+      <div class="more">
+        <div><label for="seed">Take number</label><input id="seed" inputmode="numeric" pattern="[0-9]*" maxlength="10" placeholder="New each time" aria-describedby="seedhelp">
+          <p id="seedhelp">The same number gives the same reading of the same text.</p><button type="button" id="keep" hidden></button></div>
+        <div><label for="temperature">Variety</label><input id="temperature" type="number" min="0" max="2" step="0.05" aria-describedby="thelp"><p id="thelp">Lower is steadier, higher is livelier but slips more often.</p></div>
+        <div><label for="top_p">Range of choices</label><input id="top_p" type="number" min="0.05" max="1" step="0.05" aria-describedby="phelp"><p id="phelp">Between 0.05 and 1. Lower leaves out unlikely sounds.</p></div>
+      </div>
+    </details>
+  </form>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id), RATE = 48000, form = $("form"), text = $("text");
+const pick = name => form.elements[name].value;
+
+/* ---------- playing: pieces are lined up on the audio clock as they arrive ---------- */
+let ctx = null;
+class Player {
+  constructor() { this.marks = []; this.waiting = []; this.lead = .15; this.head = 0; this.on = false; this.dead = false; this.gaps = 0; this.firstSound = null; }
+  add(pcm, chunk, at) {                                    // at = place of this piece in the whole recording, in samples
+    if (this.dead || !pcm.length) return;
+    this.waiting.push({ pcm, chunk, at });
+    if (this.on || this.waiting.reduce((n, w) => n + w.pcm.length, 0) >= this.lead * RATE) this.flush();
+  }
+  flush() {
+    if (this.dead) return;
+    const now = ctx.currentTime;
+    if (this.waiting.length && this.head < now + .005) {   // the first piece, or the sound ran dry
+      if (this.on) { this.gaps++; this.lead = Math.min(2, this.lead * 2); }
+      this.head = now + (this.on ? this.lead : .03); this.on = true; this.firstSound ??= performance.now() + (this.head - now) * 1000;
+    }
+    for (const { pcm, chunk, at } of this.waiting) {
+      const b = ctx.createBuffer(1, pcm.length, RATE), d = b.getChannelData(0); for (let i = 0; i < pcm.length; i++) d[i] = pcm[i] / 32768;
+      const n = ctx.createBufferSource(), g = ctx.createGain(); n.buffer = b; n.connect(g).connect(ctx.destination); n.start(this.head);
+      this.marks.push({ n, g, chunk, at, t: this.head, end: this.head + pcm.length / RATE }); this.head += pcm.length / RATE;
+    }
+    this.waiting = [];
+  }
+  cut(marks) { const now = ctx.currentTime; for (const m of marks) { m.g.gain.setTargetAtTime(0, now, .012); try { m.n.stop(now + .06); } catch {} } }
+  drop(chunk) {                                            // a broken take: silence what has not been heard yet
+    this.waiting = this.waiting.filter(w => w.chunk !== chunk); const now = ctx.currentTime, gone = this.marks.filter(m => m.chunk === chunk); if (!gone.length) return;
+    this.cut(gone.filter(m => m.end > now)); this.marks = this.marks.filter(m => m.chunk !== chunk); this.head = Math.max(gone[0].t, now + .08);
+  }
+  stop() { this.dead = true; this.waiting = []; this.cut(this.marks.filter(m => m.end > ctx.currentTime)); }
+  place() { const now = ctx ? ctx.currentTime : 0; let p = null; for (const m of this.marks) if (m.t <= now) p = m.at + Math.min(now, m.end) * RATE - m.t * RATE; return p; }
+  get finished() { return !this.waiting.length && ctx.currentTime >= this.head; }
+}
+
+/* ---------- the recording: every chunk keeps its own pieces, so a broken take can be thrown away ---------- */
+let take = null, player = null, busy = null, phase = "idle";
+const total = () => take ? take.chunks.reduce((n, c) => n + c.size, 0) : 0;
+function* pieces() { let at = 0; for (const c of take.chunks) for (const p of c.parts) { yield [p, c, at]; at += p.length; } }
+
+async function* messages(body) {                           // letter, 4 bytes of length, content
+  const r = body.getReader(); let have = new Uint8Array(0);
+  for (;;) {
+    while (have.length >= 5) {
+      const n = new DataView(have.buffer, have.byteOffset).getUint32(1, true); if (have.length < 5 + n) break;
+      yield [String.fromCharCode(have[0]), have.slice(5, 5 + n)]; have = have.subarray(5 + n);
+    }
+    const { done, value } = await r.read(); if (done) return;
+    const j = new Uint8Array(have.length + value.length); j.set(have); j.set(value, have.length); have = j;
+  }
+}
+
+async function speak() {
+  const words = text.value.trim(); complain("");
+  if (!words) { text.focus(); return complain("Type something to say first."); }
+  halt(); ctx ??= new AudioContext({ sampleRate: RATE }); ctx.resume();
+  const mine = busy = new AbortController(), p = player = new Player(), t = take = { chunks: [], expected: 0, mood: pick("mood"), seed: null, asked: performance.now() };
+  const ask = { text: words, mood: pick("mood"), lang: pick("lang") }, seed = $("seed").value.trim();
+  if (seed) ask.seed = Number(seed);
+  for (const k of ["temperature", "top_p"]) if ($(k).value !== "") ask[k] = Number($(k).value);
+  set("making"); let ended = false;
+  try {
+    const r = await fetch("/speak", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(ask), signal: mine.signal });
+    if (!r.ok) throw new Error((await r.json()).error);
+    for await (const [kind, data] of messages(r.body)) {
+      if (mine !== busy) return;
+      const now = t.chunks[t.chunks.length - 1];
+      if (kind === "a") { const pcm = new Int16Array(data.buffer); p.add(pcm, now, total()); now.parts.push(pcm); now.size += pcm.length; bars(now, pcm); continue; }
+      const m = JSON.parse(new TextDecoder().decode(data));
+      if (m.event === "start") { t.seed = m.seed; t.expected = m.chunks.reduce((n, c) => n + c.seconds, 0) * RATE; }
+      else if (m.event === "chunk") { if (!m.take) t.chunks.push({ text: m.text, lang: m.lang, parts: [], size: 0, bars: [] }); }
+      else if (m.event === "drop") { p.drop(now); Object.assign(now, { parts: [], size: 0, bars: [] }); }
+      else if (m.event === "replaced") { p.stop(); ended = true; complain("Stopped, because the voice was asked to say something else from another page."); }
+      else if (m.event === "error") throw new Error("The voice program had a problem: " + m.error);
+      else if (m.event === "end") { ended = true; t.expected = total(); if (m.warnings.length) complain("Part of this may sound wrong even after several tries. Press Speak for a new take."); }
+    }
+    if (!ended) throw new TypeError();
+    p.flush(); if (p.dead) return set("idle"); set("playing");
+  } catch (e) {
+    if (mine !== busy || e.name === "AbortError") return;
+    p.stop(); set("idle"); complain(e instanceof TypeError ? "The voice program is not answering. Start it with start.bat, then press Speak again." : e.message);
+  }
+}
+function halt() { busy?.abort(); busy = null; player?.stop(); set("idle"); }
+function again() { halt(); player = new Player(); busy = new AbortController(); for (const [p, c, at] of pieces()) player.waiting.push({ pcm: p, chunk: c, at }); ctx.resume(); player.flush(); set("playing"); }
+function save() {
+  const n = total() * 2, h = new DataView(new ArrayBuffer(44)), s = (o, t) => [...t].forEach((c, i) => h.setUint8(o + i, c.charCodeAt(0)));
+  s(0, "RIFF"); h.setUint32(4, 36 + n, true); s(8, "WAVEfmt "); h.setUint32(16, 16, true); h.setUint16(20, 1, true); h.setUint16(22, 1, true); h.setUint32(24, RATE, true); h.setUint32(28, RATE * 2, true); h.setUint16(32, 2, true); h.setUint16(34, 16, true); s(36, "data"); h.setUint32(40, n, true);
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([h, ...[...pieces()].map(x => x[0])], { type: "audio/wav" })); a.download = `capricorn ${take.mood} ${take.seed}.wav`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+}
+
+/* ---------- what the page shows ---------- */
+function complain(t) { $("say").textContent = t; }
+function set(p) {
+  phase = p; const some = total() > 0; $("speak").textContent = p === "idle" ? "Speak" : "Stop"; $("again").disabled = p !== "idle" || !some; $("save").disabled = p === "making" || !some;
+  $("state").textContent = p === "making" ? "Speaking" : p === "playing" ? "" : some ? "Finished" : ""; $("keep").hidden = !take || take.seed === null; if (take) $("keep").textContent = `Use ${take.seed} again`;
+  draw(); if (p !== "idle") requestAnimationFrame(tick);
+}
+function tick() { if (phase === "idle") return; if (phase === "playing" && player.finished) return set("idle"); draw(); requestAnimationFrame(tick); }
+const STEP = 960;                                          // one bar of the finest picture = 20 ms
+function bars(c, pcm) { for (let i = 0; i < pcm.length; i += STEP) { let m = 0; for (let j = i; j < Math.min(i + STEP, pcm.length); j += 3) m = Math.max(m, Math.abs(pcm[j])); c.bars.push(m / 32768); } }
+const clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+function draw() {
+  const cv = $("wave"), w = cv.clientWidth, h = cv.clientHeight, r = devicePixelRatio || 1; if (cv.width !== Math.round(w * r)) { cv.width = Math.round(w * r); cv.height = Math.round(h * r); }
+  const g = cv.getContext("2d"), css = getComputedStyle(document.documentElement), slots = Math.floor(w / 5); g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h); g.lineWidth = 3; g.lineCap = "round";
+  const all = take ? take.chunks.flatMap(c => c.bars) : [], made = total(), whole = Math.max(made, take ? take.expected : 0, 1), at = phase === "idle" ? made : player?.place() ?? 0;
+  const mood = css.getPropertyValue("--mood"), rest = css.getPropertyValue("--faint");
+  for (let i = 0; i < slots; i++) {
+    const a = i / slots * whole, b = (i + 1) / slots * whole, there = a < made; let m = 0;
+    if (there) for (let k = Math.floor(a / made * all.length); k < Math.max(Math.floor(a / made * all.length) + 1, Math.min(all.length, b / made * all.length)); k++) m = Math.max(m, all[k] || 0);
+    const y = Math.max(.5, Math.min(1, m * 1.5) * (h / 2 - 7)); g.strokeStyle = there ? mood : rest; g.globalAlpha = there && a >= at ? .38 : 1; g.beginPath(); g.moveTo(i * 5 + 2.5, h / 2 - y); g.lineTo(i * 5 + 2.5, h / 2 + y); g.stroke();
+  }
+  g.globalAlpha = 1; let line = "", lang = "en";
+  if (take && phase !== "idle") { let n = 0; for (const c of take.chunks) { if (n <= at) { line = c.text; lang = c.lang; } n += c.size; } }
+  if ($("line").textContent !== line) { $("line").textContent = line; $("line").lang = lang; }
+  $("time").textContent = made ? (phase === "idle" ? clock(made / RATE) : `${clock(at / RATE)} of ${phase === "making" ? "about " : ""}${clock(whole / RATE)}`) : "";
+}
+
+form.addEventListener("submit", e => { e.preventDefault(); phase === "idle" ? speak() : halt(); });
+form.addEventListener("invalid", () => { document.querySelector("details").open = true; }, true);      // so the wrong field can be seen
+$("again").onclick = again; $("save").onclick = save; $("keep").onclick = () => { $("seed").value = take.seed; };
+addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); if (form.reportValidity()) speak(); } else if (e.key === "Escape" && phase !== "idle") halt(); });
+$("moods").addEventListener("change", () => { document.documentElement.dataset.mood = pick("mood"); draw(); });
+const grow = () => { text.style.height = "auto"; text.style.height = text.scrollHeight + "px"; }; text.addEventListener("input", grow); addEventListener("resize", () => { grow(); draw(); }); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+fetch("/info").then(r => r.json()).then(i => { const m = form.querySelector(`[name=mood][value="${i.mood}"]`); if (m) { m.checked = true; document.documentElement.dataset.mood = i.mood; } $("temperature").placeholder = i.temperature; $("top_p").placeholder = i.top_p; draw(); }).catch(() => complain("The voice program is not answering. Start it with start.bat, then reload this page."));
+grow(); draw();
+</script>
+</body>
+</html>

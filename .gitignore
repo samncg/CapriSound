@@ -1,0 +1,26 @@
+# Training artifacts, checkpoints & large binaries (attach ONNX models to GitHub Releases)
+work/
+out/
+listen/
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.zip
+*.npz
+*.npy
+*.wav
+*.flac
+
+# Keep only small showcase demo samples in examples/samples/
+*.mp3
+!examples/samples/*.mp3
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

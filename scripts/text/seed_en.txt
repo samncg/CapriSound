@@ -1,0 +1,226 @@
+neutral|So I finally tried that little noodle place near the station.
+neutral|I think I left my keys on the kitchen counter again.
+neutral|Give me five minutes, I just need to finish this one thing.
+neutral|It's not that far, maybe a fifteen minute walk if we cut through the park.
+neutral|I was going to cook tonight, but honestly, leftovers sound fine too.
+neutral|Do you want the window seat, or should I take it?
+neutral|My sister's coming over on Thursday, so I should probably clean up a bit.
+neutral|Yeah, I saw your message, I just forgot to hit send on my reply.
+neutral|The meeting got moved to three thirty, so we've got time for coffee.
+neutral|Hmm, let me think about it and get back to you tomorrow.
+neutral|I usually put on some music while I work, nothing too loud, just something in the background.
+neutral|If you turn left at the bakery, it's the second building with the blue door.
+neutral|I've been meaning to read that book for ages, but it just sits there on my shelf, judging me.
+neutral|Okay, so here's the plan. We grab lunch first, then we go look at the shoes, and after that we're free.
+neutral|Can you pass me the charger? Mine's at four percent.
+neutral|It rained all morning, and then right around noon it just stopped, like someone flipped a switch.
+neutral|I don't really mind either way, you pick.
+neutral|Wait, which one was yours again, the green cup or the white one?
+neutral|She said she'd call around eight, but you know how she is with time.
+neutral|I watched two episodes last night, and I still have no idea what's going on.
+neutral|There's some fruit in the fridge if you get hungry later.
+neutral|The train takes about forty minutes, and then it's a short bus ride from there.
+neutral|I like this jacket, but the sleeves are a little long on me.
+neutral|Well, technically it's still summer, even if it doesn't feel like it.
+neutral|You know what, let's just walk. The weather's actually kind of nice.
+neutral|I changed the password last week, so the old one won't work anymore.
+happy|Oh, you came! I was hoping you would!
+happy|Guess what? I got the job!
+happy|This is so good, you have to try a bite!
+happy|I've been smiling all day and I don't even know why.
+happy|Look at the sky right now, isn't it beautiful?
+happy|Thank you, thank you, thank you! You really didn't have to!
+happy|I missed this. Just sitting here, laughing about nothing with you.
+happy|It fits perfectly! How did you know my size?
+happy|We actually did it, we finished the whole thing in one weekend!
+happy|You remembered my birthday! Okay, now I'm going to cry, but in a good way.
+happy|Everything went right today, for once. Even the bus was on time!
+happy|Aw, look at his little face! Can we keep him? Please?
+happy|I knew you could do it. I'm so proud of you!
+happy|Best day ever. I mean it, I'm not even exaggerating this time.
+happy|The flowers finally bloomed! I was starting to think I'd killed them.
+happy|Hey, you're home! How was your day? Tell me everything.
+happy|I made pancakes, and they actually came out round!
+happy|You laughed! I saw it, don't even try to hide it!
+happy|Friday night, warm blanket, good movie. What more could a girl want?
+happy|She said yes! She actually said yes! Oh, I'm so happy for you two!
+happy|I could listen to this song a hundred times and never get tired of it.
+happy|Finally, a weekend with nothing planned. It feels like a gift.
+excited|Oh my gosh, oh my gosh, it's starting!
+excited|Are you serious right now? We got front row seats?
+excited|Come on, come on, hurry up, we're going to miss it!
+excited|I can't sit still, I've been waiting for this all year!
+excited|Did you see that? Did you see that? She came out of nowhere!
+excited|Okay okay okay, open it! Open it right now!
+excited|We're going to the beach tomorrow, and I already packed everything, twice!
+excited|One more round! I swear I almost had it that time!
+excited|Three, two, one, go! Go go go!
+excited|It's snowing! Get your coat, we're going outside!
+excited|No way! No way, that's the exact one I wanted!
+excited|You have to hear this, it's the craziest story, you're not going to believe it!
+excited|I just checked, and there are only two tickets left, so should I buy them? I'm buying them!
+excited|We won! We actually won! I'm shaking, look at my hands!
+excited|The plane leaves in six hours and I haven't slept at all, but who cares, we're going to Japan!
+excited|Higher! Higher! Oh, this is amazing!
+excited|Tell me, tell me, tell me! What did he say?
+excited|New season, new characters, and it drops at midnight. I am so ready!
+excited|You're here! You're really here! Let me look at you!
+excited|I had the best idea in the shower. Okay, listen, this is going to change everything!
+sad|I really thought he would call.
+sad|It's fine. I'm fine. I just need a minute.
+sad|I keep reaching for my phone to tell her, and then I remember.
+sad|I don't know what I did wrong.
+sad|The house feels so quiet now that everyone's gone.
+sad|You said you'd be there. I waited for two hours.
+sad|I tried so hard, and it still wasn't enough.
+sad|Please don't go yet. Just stay a little longer, okay?
+sad|I miss the way things used to be, before everything got so complicated.
+sad|He didn't even say goodbye.
+sad|Sometimes I pretend I'm okay, because it's easier than explaining.
+sad|I'm sorry. I should have told you sooner.
+sad|She was with me for fourteen years. The bed feels too big without her.
+sad|I guess I just wanted someone to notice.
+sad|It hurts more than I thought it would.
+sad|I found your old letter today, and I had to sit down for a while.
+sad|Maybe we just weren't meant to be. I don't know. I don't know anymore.
+sad|I don't want to talk about it. Not tonight.
+sad|I promised myself I wouldn't cry, and look at me.
+sad|It's my last day here. I didn't think it would be this hard.
+angry|Are you kidding me right now?
+angry|I told you three times. Three times!
+angry|No. Don't you dare turn this around on me.
+angry|Stop it. Just stop. I don't want to hear another excuse.
+angry|You ate my cake? It had my name on it!
+angry|I am so sick of cleaning up after everyone in this house!
+angry|How could you do that without even asking me?
+angry|Give it back! That's not yours!
+angry|Oh, now you care? Where was that last week?
+angry|Don't tell me to calm down, I am calm!
+angry|That is not what happened, and you know it.
+angry|You lied to me. You looked me right in the eyes, and you lied.
+angry|I said no, and I meant no. What part of that is hard to understand?
+angry|Forty minutes! I've been standing in the rain for forty minutes!
+angry|You know what? Fine. Do whatever you want. See if I care.
+angry|He cut in line, and then he laughed about it! Who does that?
+angry|Get out. I mean it. Get out of my room!
+angry|Every single time! You do this every single time!
+angry|If you break one more glass, I swear, you're drinking out of a bowl.
+angry|I can't believe I trusted you with this.
+surprised|Wait, what? Say that again?
+surprised|You did what?
+surprised|Oh! You scared me! How long have you been standing there?
+surprised|Hold on. Is that really you in this picture?
+surprised|No way, you two know each other?
+surprised|Huh? It's already midnight? Where did the time go?
+surprised|That's impossible. I locked that door myself.
+surprised|You made this? By yourself? With no recipe?
+surprised|Seventeen thousand dollars? For a chair?
+surprised|Oh wow, I did not see that coming.
+surprised|Wait wait wait, go back. Did you just say married?
+surprised|You're leaving tomorrow? Tomorrow tomorrow?
+surprised|Is that a horse? Why is there a horse in the parking lot?
+surprised|What do you mean, it was open the whole time?
+surprised|Oh! I didn't know you could sing like that!
+surprised|You cut your hair! It looks so different!
+surprised|Hang on, she's your mother? But she looks so young!
+surprised|I got a letter. A real one. Who even sends letters anymore?
+scared|Did you hear that? There's someone downstairs.
+scared|Don't let go. Please, please don't let go.
+scared|I don't like this. Can we go back?
+scared|Turn the light on. Turn it on, turn it on!
+scared|What if it doesn't work? What if something goes wrong?
+scared|There's a spider on your shoulder. Don't move. Don't move!
+scared|I can't look. Tell me when it's over.
+scared|My hands won't stop shaking.
+scared|Something's not right. The door was closed when we left.
+scared|Hello? Is anybody there?
+scared|I have to give the speech in ten minutes, and I can't remember a single word.
+scared|It's getting closer. I think it's getting closer.
+scared|Stay behind me, and whatever you do, don't make a sound.
+scared|The doctor said she'd call by noon, and it's almost four.
+scared|I had that dream again. The one with the long hallway.
+scared|We're lost, aren't we? Just tell me the truth.
+scared|Please pick up, please pick up, please pick up.
+tender|Hey, come here. It's going to be okay.
+tender|You've done enough for today. Go get some rest.
+tender|I'm right here. I'm not going anywhere.
+tender|You don't have to be strong all the time, you know.
+tender|Sweet dreams. I'll see you in the morning.
+tender|Take your time. There's no rush.
+tender|I made you some tea. Careful, it's hot.
+tender|Whatever happens, you've got me, okay?
+tender|You were so brave today. I hope you know that.
+tender|Let me see. Does it still hurt?
+tender|I love the way you talk about the things you care about.
+tender|It's cold out there. Here, take my scarf.
+tender|Shh, it's all right. It was only a dream.
+tender|You're allowed to have bad days. Everybody does.
+tender|Thank you for telling me. I know that wasn't easy.
+tender|I saved you the last piece, because I know it's your favorite.
+tender|Close your eyes. Breathe in slowly, and let it all go.
+tender|You make this place feel like home.
+tender|If you ever get lonely, just call me. I don't care what time it is.
+tender|Look how far you've come. A year ago, you wouldn't have even tried.
+teasing|Oh? Is somebody jealous?
+teasing|Look at you, all dressed up. Who are you trying to impress?
+teasing|Aww, you missed me. Just admit it.
+teasing|Say please. Come on, I want to hear you say it.
+teasing|You're blushing! You are! Your ears are bright red!
+teasing|Hmm, I could tell you, but what do I get in return?
+teasing|Wow, you woke up before noon. Should I call the news?
+teasing|Nope! Wrong again. That's three to zero, by the way.
+teasing|Catch me if you can, slowpoke!
+teasing|You're cute when you're confused.
+teasing|I know something you don't know.
+teasing|Is that your singing voice? Oh. Oh no.
+teasing|Fine, I'll share. One fry. A small one.
+teasing|You lost to a nine year old. I'm never letting you forget this.
+teasing|Mhm. Sure. And I'm the queen of England.
+teasing|Don't look at me like that, you started it!
+teasing|So, when were you going to tell me about your little secret?
+teasing|Oh, you're good. But I'm better.
+teasing|Are you going to eat that? No? Too late!
+teasing|Did you just trip over nothing? Again?
+whisper|Shh, don't wake him up.
+whisper|Come closer, I have to tell you a secret.
+whisper|I think they're asleep. Let's go, quietly.
+whisper|Don't turn around, but he's looking right at you.
+whisper|Can you keep a secret? Promise me.
+whisper|I hid it under the stairs, where nobody ever looks.
+whisper|It's three in the morning. What are you still doing up?
+whisper|Good night. Sleep tight. I'll be right here.
+whisper|Listen. Can you hear the rain?
+whisper|Just between you and me, I never liked that painting.
+whisper|Follow me, and watch out for the third step. It creaks.
+whisper|Close your eyes. Relax your shoulders. That's it.
+whisper|The movie's about to start. Here, share my blanket.
+whisper|I've never told anyone this before.
+sleepy|Five more minutes. Please.
+sleepy|What time is it? No, don't tell me. I don't want to know.
+sleepy|I'm so tired I put my phone in the fridge.
+sleepy|Mm, this bed is so warm. I'm never getting up.
+sleepy|I stayed up until four, and I regret everything.
+sleepy|Can we do this tomorrow? My brain stopped working an hour ago.
+sleepy|Good morning. Is there coffee? Please say there's coffee.
+sleepy|I'm not asleep. I'm just resting my eyes.
+sleepy|It's been such a long week. I just want to lie down and not think about anything.
+sleepy|Hmm? Sorry, I wasn't listening. What did you say?
+sleepy|Turn off the light, would you?
+sleepy|I had the weirdest dream. There was a penguin, and he was my boss.
+sleepy|Ugh, Monday already? Didn't we just have one of those?
+serious|Listen to me carefully, because I'm only going to say this once.
+serious|I've thought about it for a long time, and I've made my decision.
+serious|This matters to me. I need you to understand that.
+serious|If we don't fix this now, it's only going to get worse.
+serious|I'm not angry with you. I just want to know the truth.
+serious|There are some things you can't take back once you've said them.
+serious|You asked for my honest opinion, so here it is.
+serious|We all make mistakes. What counts is what you do next.
+serious|In the end, it was never about the money. It was about keeping a promise.
+serious|Before we begin, please read the instructions on page twelve.
+serious|The river rises every spring, and every spring the village moves a little further up the hill.
+serious|Nobody knew who had built the lighthouse, only that its lamp had never once gone out.
+serious|I owe you an apology, and not a small one.
+serious|Think about where you want to be in five years, then ask yourself what you did today to get there.
+serious|For a moment nobody spoke. Then, very quietly, she began to laugh.
+serious|The experiment was repeated four times, and each time the result was the same.

@@ -1,0 +1,1024 @@
+neutral|The dentist had an opening on Tuesday, so I took it. It's just a cleaning, and then I'll probably walk over to the library since it's right there.
+neutral|Soup's on the stove.
+neutral|Turns out the squeaky noise in the car was just an umbrella rolling around under the back seat. I feel a little silly for booking the mechanic.
+neutral|They're repaving the road by the school this week, so if you're driving, go around by the river instead. It adds maybe four minutes.
+neutral|Which drawer do the batteries live in?
+neutral|My neighbor keeps bees, actually. She gave me a jar of honey last spring, and it tasted faintly of lavender, which I didn't expect at all.
+neutral|I'd say medium. The large looks enormous.
+neutral|For the salad, I usually just use lemon, olive oil, and a pinch of salt. People think there's a secret, but, um, that's really all it is.
+neutral|Somebody left a scarf on the third floor, a gray one with tassels. I hung it by the elevator in case they come back for it.
+neutral|The laundry should be done in about twenty minutes. Could you move it over to the dryer if I'm still on the phone?
+neutral|Not bad, actually.
+neutral|I switched to the morning class because the evening one was always packed. It means getting up at six, but at least there's space to stretch out.
+neutral|We're out of oat milk, and there's maybe one egg left.
+neutral|Hm, the map says left, but the sign says straight ahead. I'd trust the sign, I think. Maps are always a bit behind around here.
+neutral|He plays the cello, or, no, sorry, the viola. I always mix those two up, and he's always very polite about it.
+neutral|Our flight's at ten past seven, which means leaving the house by four thirty. I already ordered the taxi, so there's nothing left to do but pack.
+neutral|Put the heavy boxes at the bottom and the lampshade on top.
+neutral|I read somewhere that octopuses have three hearts. I don't know what you'd do with that information, but, well, now you have it too.
+neutral|The museum's free on the first Sunday of the month, so we could wait a week and save the money for lunch.
+neutral|Every window on this side faces the courtyard.
+neutral|I'm switching phone plans, so if you get a weird text from an unknown number later, that's probably me testing things.
+neutral|There's a trick to that lock. You have to pull the door toward you first, then turn the key, and then sort of lean on it.
+happy|The tomatoes are ripe! I picked a whole bowl this morning, and they're still warm from the sun. Here, close your eyes and smell this one.
+happy|I slept for nine whole hours. Nine! The birds were singing, the coffee was perfect, and I swear even my hair decided to cooperate today.
+happy|Grandpa finally learned how to do video calls, and he spent the entire time showing me the ceiling. It was the best conversation I've had all week.
+happy|Mmm, fresh bread!
+happy|You should've seen her face when the whole class started clapping. She was trying so hard to look serious, and then this huge grin just took over.
+happy|My little brother passed his driving test, first try, no mistakes!
+happy|There's something about the first swim of the summer, you know? The water was freezing, everyone was shrieking, and I didn't want to get out.
+happy|I found a twenty in my winter coat. Lunch is on me!
+happy|They named the puppy after me! Can you believe that? There's a tiny, wobbly, round little dog out there with my name, and I couldn't be more honored.
+happy|It's so good to hear your voice.
+happy|We danced in the kitchen while the rice was cooking, and the rice burned, and honestly, neither of us cared one bit.
+happy|The doctor said everything looks great, so I walked home the long way, through the market, and bought myself the biggest bunch of sunflowers they had.
+happy|Oh, this blanket is ridiculously soft. I'm keeping it forever.
+happy|Yay, you saved me a seat!
+happy|After six months of practice, I played the entire song without stopping once. My fingers are sore and I'm grinning like an absolute fool.
+happy|Somebody left a note on my desk that just says you're doing great. I have no idea who it was, but it completely made my morning.
+happy|The whole street smells like cinnamon today, and I'm not complaining.
+happy|I love it when it rains and we've got nowhere to be. Put the kettle on, grab the cards, and let's stay in our pajamas until dinner.
+happy|Everyone showed up tonight, even the ones who live two hours away!
+excited|The package is here! It's here, it's here! Where are the scissors? No, forget the scissors, I'll use my teeth!
+excited|You know that tiny theater downtown, the one with the velvet seats? They're showing our movie on Friday, on actual film, and I already got us two tickets!
+excited|Look, dolphins! Right there!
+excited|I just got off the phone with the gallery, and they want my paintings. Not one, not two, all of them! I have to call my mom!
+excited|Okay, so picture this: a treehouse, but with a slide, and a telescope on the roof, and a bell you ring when somebody wants to come up!
+excited|Quick, get the camera, she's taking her first steps!
+excited|We're only one point behind with thirty seconds left! I can't breathe, I can't watch, oh, pass it, pass it, pass it!
+excited|The band's coming back for another song! Listen to that crowd!
+excited|Guess who's going to learn how to fly a plane? Me! I signed up this morning, and my first lesson is on Saturday, and I'm absolutely losing my mind!
+excited|It worked!
+excited|They're lighting the lanterns now, hundreds of them, all at once! Come up here, you can see the whole river from the top of the steps!
+excited|I found it! After all these years, I found the exact same edition, same cover, same illustrations, sitting in a box at a yard sale for one dollar!
+excited|Pack a bag, any bag, we're leaving in an hour!
+excited|There's a meteor shower tonight, and the sky's supposed to be completely clear! Let's drive out to the lake and lie on the hood of the car!
+excited|Wait till you see what's behind this curtain!
+excited|My cousin's having twins! Twins! I'm going to knit two of everything, and I don't even know how to knit yet, but I'm starting tonight!
+excited|Everybody grab a paintbrush, this wall is ours!
+sad|The bakery on the corner closed down. The one where Dad used to take me every Saturday. There's just brown paper over the windows now.
+sad|Nobody saved me a chair.
+sad|I practiced that speech for weeks, and when I got up there, my mind just went blank. Everyone was so nice about it, and somehow that made it worse.
+sad|Her sweater still smells like her. I haven't washed it, and I don't think I'm going to.
+sad|We used to talk every single day, and now I find out about your life from other people. I don't even know when that started.
+sad|They chose somebody else. They were very kind about it, they said it was close, but... I'd already pictured my desk by the window.
+sad|I left the porch light on, just in case.
+sad|The garden was hers, really. I water it and I pull the weeds, but the roses know the difference, and so do I.
+sad|It's okay, I'll just eat by myself.
+sad|He asked how I was doing, and I said good, busy, you know. And then I sat in the car for twenty minutes before I could drive home.
+sad|I thought moving to a new city would fix it. But I unpacked all my boxes, and the same heavy feeling was sitting there at the bottom.
+sad|You were the first person I wanted to tell, and then I remembered we don't do that anymore.
+sad|All those photos, gone. I kept meaning to back them up, and I never did, and now there's nothing left of that whole summer.
+sad|I don't feel like singing today.
+sad|My best friend's moving away on Sunday. We keep making jokes about it, because if we stop joking, one of us is going to cry.
+sad|She forgot who I was again today. She was sweet about it, she held my hand, but she called me by somebody else's name.
+sad|The swings are empty this time of year. I still walk past them, though.
+tender|You look worn out, love. Leave the dishes, I'll get them. Just sit with me for a bit and tell me about the good parts of your day.
+tender|Easy now. I've got you.
+tender|I put an extra blanket on your side, because I noticed you were shivering last night. Tell me if it's too heavy, okay?
+tender|There's no wrong way to miss someone. If you want to talk about him, I'm listening, and if you'd rather sit here quietly, that's fine too.
+tender|Your hands are freezing. Give them here.
+tender|When you were little, you used to fall asleep holding my thumb. I never moved, not even when my arm went numb. I just didn't want to wake you.
+tender|Hey, you tried something hard, and you stuck with it. I think that's wonderful, no matter what the score says.
+tender|Slow down, sweetheart. Nobody's angry with you. Take a breath, and start again from the beginning.
+tender|I kept every drawing you ever gave me. They're in that blue folder, the one on the top shelf, and I look at them whenever I need a smile.
+tender|Come sit by the fire and warm up.
+tender|You don't need to explain a thing. I could hear it in your voice, so I just got in the car and came over.
+tender|It's a tiny scrape, that's all. We'll clean it, put a bandage on it, and then I'll give it a kiss so it heals faster.
+tender|I like how you hum when you think nobody's listening. Please don't ever stop doing that.
+tender|Oh, honey. That must have been so hard to carry all alone. I wish you'd told me, but I'm really glad you're telling me now.
+tender|Rest your head here.
+tender|Growing old with you sounds pretty lovely, you know. Two rocking chairs, one crossword, and you pretending you don't need glasses.
+tender|The world can wait until tomorrow. Tonight it's just us, some soup, and that silly show you like so much.
+teasing|Oh, so now you like my playlist? Interesting. I seem to remember somebody calling it, what was it, music for elevators?
+teasing|Nice hat, captain.
+teasing|You said you'd be ready in five minutes, and that was, let me see, forty-five minutes ago. Should I water the plants while I wait? Raise a family?
+teasing|Aw, did the big scary moth chase you out of the kitchen?
+teasing|I'm not saying you're a bad cook. I'm just saying the smoke alarm knows your name, and I think it's starting to have feelings for you.
+teasing|Somebody's been practicing their dance moves in the mirror. Don't deny it, the curtains were open!
+teasing|You know, for someone who doesn't like dessert, you sure have a lot of chocolate on your chin.
+teasing|Go on, guess. I'll give you a hint. It's big, it's fluffy, and it's currently sleeping on your favorite sweater.
+teasing|Mm, very brave of you to wear white to a spaghetti dinner. I'll give it ten minutes. No, you know what? Five.
+teasing|Who's a sore loser? You are!
+teasing|I'd let you win, but then you'd get all smug, and frankly, I've seen your victory dance. The world isn't ready for it.
+teasing|Did you really just wave at a mannequin? Oh, that's adorable. No, no, go back and introduce yourself, it's only polite.
+teasing|Funny how you always get a stomachache right before it's time to do the dishes.
+teasing|You kept the little drawing I made you! In your wallet! Oh, you're such a softie, and I'm absolutely going to tell everyone.
+teasing|I'll trade you a secret for that cookie.
+teasing|Look who finally learned how to parallel park. It only took three tries, two honks, and one very patient old man giving directions.
+teasing|Are those my socks? Those are my socks! I've been blaming the washing machine for months, and it was you, you little thief!
+teasing|Tick tock, genius. The puzzle's not going to solve itself.
+teasing|Your handwriting's so mysterious. Is this a grocery list or a treasure map? It either says butter, or it says beware.
+teasing|Uh huh, and how long was the fish this time?
+neutral|Honestly, the second draft reads better. You cut the part about the budget, right? That whole section was just slowing everything down.
+neutral|Spare towels are under the sink.
+neutral|Do you know if the pharmacy's open past nine? I need to pick up a prescription, and I won't be done here until at least eight thirty.
+neutral|It's one of those board games where the rules take an hour to explain, and then you're finished in fifteen minutes.
+neutral|Half a cup, I think. Maybe a little more.
+neutral|My aunt lives out by the reservoir, past the windmills. There's no signal there, so if I don't answer this weekend, that's why.
+neutral|Tuesday works. Wednesday's a mess.
+neutral|I tried the crossword on the train and got stuck on one clue. Seven letters, a type of cloud, starts with C. Any ideas?
+neutral|The heating comes on by itself around six.
+neutral|When you water the fern, just mist the leaves a little. If you soak the soil, the roots start to rot, and then it goes all droopy.
+neutral|She used to teach geography, then she quit and opened a shop that only sells buttons. It's doing surprisingly well.
+neutral|I put the receipts in an envelope and wrote the month on the front, so it should be easy to find the one from the plumber.
+neutral|Watch the step, it's uneven.
+neutral|There are two trails up to the ridge. One's short and steep, the other's longer but shaded, and in this heat I'd pick the shaded one.
+neutral|Um, I believe the blue folder's the current version, and the green one's from last year.
+neutral|So the washing machine makes this thumping sound on the spin cycle, but only when there's a towel in there. I just take the towel out.
+neutral|I've got a haircut at noon, then I'm free until the parents' meeting.
+neutral|We could split the bill three ways, or I'll get this one and you get the next. Either's fine with me.
+neutral|The documentary was about mushrooms, mostly. Did you know some of them glow in the dark? Just a faint green, but still, it looked unreal.
+neutral|Print it double-sided if you can, we're low on paper.
+neutral|He's allergic to walnuts, not peanuts. I double-checked with his mom before I baked anything.
+neutral|Every time I visit, they've moved the furniture around again. Last month the piano was in the hallway, and now it's blocking half of the balcony door.
+happy|Ha, I can't believe how well this turned out! I just threw together whatever was in the pantry, and now I'm scraping the bowl with my finger.
+happy|Our little library got saved! The whole town signed the petition, and they're even adding a reading corner with beanbags.
+happy|Good news, good news, good news!
+happy|I taught my grandma to play that racing game, and she beat me twice. She was cackling. I've never seen her so pleased with herself.
+happy|Sunshine, a picnic, and strawberries. I could get used to this.
+happy|You wouldn't believe how friendly everybody was. The lady at the ferry gave us oranges, and a fisherman showed us where to find the best view.
+happy|Hooray, no homework tonight!
+happy|My jeans from college still fit! I've been strutting around the apartment all afternoon, and the cat's the only one who's seen it, but she's impressed.
+happy|I adore this time of year. The leaves go all gold and crunchy, and everybody starts talking about pumpkins and scarves again.
+happy|The baby giggled at my hiccups! Every hiccup, a giggle. We went on like that for ten minutes, and I almost didn't want them to stop.
+happy|Wow, what a sweet thing to say. You just made my whole week.
+happy|It's finished, it's framed, and it's hanging on the wall. I walk past it on purpose, just to look at it. Is that silly? I don't care.
+happy|You brought soup! You're an angel!
+happy|Turns out I'm actually good at pottery. My first mug has a wonky handle and a thumbprint on the side, and I love it like a child.
+happy|All five of us, back around the same table. I've been looking forward to this since January.
+happy|The snow melted overnight, and there are crocuses everywhere, purple and yellow, popping up like they'd been waiting for a signal.
+happy|I got the last cinnamon roll, and I'm sharing it with you, because I'm just in that kind of mood.
+happy|Hee, that tickles! Your puppy's got the scratchiest little tongue!
+happy|Oh, this is my favorite part of the drive! You come around the bend, and then the whole ocean opens up in front of you. There, see?
+excited|Shh, shh, turn it up! They're announcing the winner, and I think, oh, I think they're about to say our school!
+excited|I did a cartwheel! A real one! My feet actually went over my head! Hang on, let me do it again, are you watching?
+excited|The hot air balloons are taking off! There must be fifty of them, all different colors, and one's shaped like a giant strawberry!
+excited|Drop everything and come outside!
+excited|You're never going to guess who just walked into the coffee shop. No, bigger. Bigger than that! I'm hiding behind a menu as we speak!
+excited|We're getting a kitten, we're getting a kitten, we're getting a kitten!
+excited|So the judges liked my pie so much that they want me on the show! Television! I need a new apron! I need, like, nine new aprons!
+excited|Ten seconds to midnight! Has everybody got a glass?
+excited|Can you feel that? The floor's shaking! The drums haven't even started yet and the floor's already shaking!
+excited|I solved it! It's the gardener! The muddy boots, the missing key, it was right in front of us the whole time!
+excited|Yes! Bullseye!
+excited|They finally picked a date for the launch, and we get to watch from the actual base, like, right there, with the big countdown clock and everything!
+excited|Move over, move over, I want to see too!
+excited|I just learned that you can rent a whole lighthouse. For a weekend! With a spiral staircase! Clear your calendar, because we're doing this!
+excited|Look how high the waves are! Grab your board!
+excited|The surprise party's tonight, and she doesn't suspect a thing! Okay, balloons, cake, candles, what am I forgetting? Oh, the guests! Ha, I should call the guests!
+excited|Hot chocolate, fireworks, and a parade with real elephants made of flowers. Let's go, let's go, before all the good spots are taken!
+sad|I made two cups of coffee this morning, out of habit. I just stood there looking at the second one until it went cold.
+sad|You didn't even read it, did you?
+sad|I know people grow apart. I do know that. I just never thought it would be us, I guess.
+sad|The vet was very gentle. She said he wasn't in any pain. I keep telling myself that, over and over, and it helps a little.
+sad|They sold the lake house. I learned to swim there. I learned everything there, really, and now somebody else is painting the shutters.
+sad|Nothing tastes like anything lately.
+sad|I waved at her across the street, and she looked straight at me, and then she just... kept walking.
+sad|Mom always did the candles. This year we couldn't find the matches, and everybody got quiet, and nobody knew what to say.
+sad|I wish I'd asked him more questions while I still had the chance. I don't even know how my own grandparents met.
+sad|Sorry. I thought I was done crying about this.
+sad|My suitcase is by the door, and I keep finding reasons not to pick it up. One more cup of tea. One more look out the window.
+sad|I studied every night for this exam, and I missed it by two points. Two points. I don't have it in me to try again.
+sad|It's strange, being surrounded by people and still feeling so alone.
+sad|The last thing I said to her was something about the garbage. Not I love you, not thank you. Just, don't forget to take the garbage out.
+sad|Oh. You're not staying for dinner.
+sad|I used to sing all the time, in the shower, on the stairs, everywhere. I'm not sure when I stopped. I only noticed today how quiet I've become.
+sad|We planned that trip for three years, and now the tickets are just sitting in a drawer.
+tender|Hey, sleepyhead, I'll carry you up to bed. No, don't worry about your shoes, I'll get them. Just put your arms around my neck.
+tender|I'm proud of you. Always have been.
+tender|You know what I noticed today? You were so patient with your brother, even when he knocked over your tower. That was really kind of you.
+tender|If the thunder gets too loud, climb in with me. There's plenty of room, and I don't mind one bit.
+tender|Here, lean on my shoulder.
+tender|It's all right to start over. People do it all the time, and most of them end up somewhere softer than where they began.
+tender|Don't worry about the vase, darling. It was only a thing. Are your fingers okay? Let me have a look.
+tender|I warmed up your slippers by the radiator. I know it's a small thing, but small things count on a day like today.
+tender|I see how hard you're trying.
+tender|Let's just watch the snow for a while. We don't have to talk, and we don't have to fix anything tonight.
+tender|Your letter came this morning, and I read it twice before breakfast. You have such a gentle way of putting things, and it really, really touched me.
+tender|You're going to be a wonderful dad. You already talk to that belly like you've known her forever.
+tender|Whenever you're ready. I can wait.
+tender|Eat a little something, please, for me? Just some toast. You haven't had a proper meal since yesterday, and I worry about you.
+tender|I still remember the day we met. You were soaking wet, you'd lost your umbrella, and you offered me half of your sandwich anyway.
+tender|Oh, little one, you found a feather. Let's keep it somewhere safe, shall we?
+tender|One day this won't ache so much. I can't tell you when, but I promise I'll sit beside you every step of the way.
+teasing|Ooh, a new haircut and a new shirt on the same day? What's their name, and when do I get to meet them?
+teasing|Sorry, was that your best shot?
+teasing|You brought four suitcases for two nights. Four! What's in there, a piano? Are we moving? Should I say goodbye to my family?
+teasing|Pfft, you call that a sandcastle? It's a sand puddle at best.
+teasing|Wait, are you crying at a cartoon about a toaster? Come here, you big marshmallow, I've got tissues and a camera.
+teasing|My, my, somebody ironed his shirt today.
+teasing|I never said you snore. I said it sounds like a small tractor's trying to climb a hill, which is completely different.
+teasing|Keep talking, I'm just quietly eating all of your popcorn.
+teasing|Your plan has only three little problems: the beginning, the middle, and the end. Apart from that, it's truly brilliant, professor.
+teasing|Go ahead, ask me nicely. I've got all day, and I've got the only umbrella.
+teasing|So you can name every dragon in that game, all sixty-two of them, but you forgot it's your turn to buy milk. Fascinating.
+teasing|Bless you. And bless you. And, wow, are you done?
+teasing|That's a lot of confidence for somebody with a price tag still hanging off his sleeve.
+teasing|You practiced that line, didn't you? You totally did! You stood in front of the mirror and did the little eyebrow thing and everything.
+teasing|Pretty please? With sprinkles?
+teasing|You've been staring at that same page for half an hour. Must be a very exciting page. Does it have pictures, or are you thinking about somebody?
+teasing|Tell you what, if you can say it three times fast, I'll do your chores for a week. Ready? No? That's what I thought.
+teasing|Hmm, warm. Warmer. Nope, ice cold, you're practically in Antarctica.
+teasing|Oh, please, you love my puns. I saw the corner of your mouth move. That was a smile, and it counts.
+teasing|The great explorer returns! Tell us, how was your journey all the way to the refrigerator?
+neutral|The gate code's four, seven, one, nine, and then you press the star key. If it beeps twice, just wait a second and try again.
+neutral|Lunch is whenever you're hungry.
+neutral|I started keeping a notebook by the bed, because all my good ideas show up right as I'm falling asleep, and by breakfast they're gone.
+neutral|Can you check whether the oven's off? I think I turned it off, but now I'm picturing it, and I'm not completely sure.
+neutral|Her office is upstairs, second door past the photocopier.
+neutral|They don't take cards there, so bring some cash. I think there's a machine across the street, next to the flower stand.
+neutral|For the interview, I'd wear the navy one. It looks smart without looking like you're trying too hard, and it doesn't wrinkle.
+neutral|Seems fair to me.
+neutral|This recipe wants smoked paprika, but we've only got the regular kind. I doubt anyone will notice, honestly.
+neutral|I was the tallest kid in my class until I was about eleven, and then everybody else caught up and I just sort of stopped.
+neutral|Someone's parked in front of the garage again, the silver van. I'll leave a note first, and if it's still there tonight, I'll ring the bell.
+neutral|Low tide's at five fifteen today.
+neutral|Usually I take the stairs, but with this knee I'm giving the elevator a chance.
+neutral|I've been learning sign language on Thursday nights. So far I can introduce myself, order tea, and say that the weather is terrible.
+neutral|You'll want to sand it lightly between coats, otherwise the paint goes on streaky. Two thin layers beat one thick one every time.
+neutral|The concert's outdoors, so maybe bring a jacket. And, uh, something to sit on, because the grass gets damp after sunset.
+neutral|As far as I know, the ferry only runs until October.
+neutral|I like the window open at night, even in winter. The room gets chilly, sure, but I sleep better with a bit of fresh air.
+neutral|Which one's cheaper per kilo, do you think, the big bag or two small ones?
+neutral|My cousin repairs clocks for a living. His workshop's full of ticking, and he says he only notices the sound when one of them stops.
+neutral|Let's see, there are six of us, so four pizzas should do it. Five if your brother's coming.
+neutral|The update took forever, and then it moved all my icons around. I've spent the morning just trying to find the calendar.
+happy|The kids put on a puppet show for us, with tickets and everything. The dragon lost his head halfway through, and we laughed until our ribs hurt.
+happy|My visa came through! Oh, what a relief!
+happy|I've never felt so light. I signed the papers, I handed in the keys, and I skipped down the steps. Actually skipped, like a six year old!
+happy|Sing it again, I love that part!
+happy|Look, the ducklings came back! Seven of them this year, all fluffy, paddling along behind their mother like a tiny parade.
+happy|Dinner was perfect, the company was perfect, and I even liked the olives. And I never like olives!
+happy|You know, I woke up today and nothing hurt. No headache, no stiff neck, nothing. I just lay there grinning at the ceiling.
+happy|Whoever invented garlic butter deserves a statue.
+happy|We found a beach with nobody on it, just us and a few seagulls. I collected shells until my pockets were so full that my shorts were sagging.
+happy|Aah, clean sheets! Is there anything better?
+happy|I'm so glad I came tonight. I almost stayed home, you know, and I would've missed all of this. The music, the lights, your terrible dancing.
+happy|She wrote back! Four whole pages, with little doodles in the margins!
+happy|My sourdough finally rose! It's got the bubbles, it's got the crackly crust, and it only took me eleven sad, flat, rubbery attempts.
+happy|Everybody's laughing, the grill's going, and somebody brought a guitar. This is exactly how I pictured it.
+happy|Thanks to you, I'm not scared of the deep end anymore. I swam all the way across and back, and I even opened my eyes underwater!
+happy|You're the best roommate ever!
+happy|I passed chemistry! Me! The girl who set her own sleeve on fire in October! The teacher shook my hand, and I think she was even happier than I was.
+happy|Just hearing the ice cream truck makes me feel eight years old again.
+happy|What a gorgeous morning. The fog's sitting low on the fields, the kettle's whistling, and I don't have to be anywhere until noon.
+excited|Everybody, everybody, listen up! We just hit a thousand signatures, and it's not even lunchtime yet!
+excited|There's a whale! A whale, right off the side of the boat! Did you see its tail? Oh, it's coming up again!
+excited|I got the lead! The lead! I walked past the list three times because I thought I was reading somebody else's name!
+excited|Hold my drink, that's my song!
+excited|The train goes underneath the sea, can you imagine? We'll be under the actual sea, eating sandwiches, and an hour later we'll be in another country!
+excited|Snow day! No school! Get the sled!
+excited|Oh, I've got goosebumps. Look at my arm! The choir hit that last note and every single hair stood straight up!
+excited|He's rounding the last corner, he's passing the red one, he's passing the blue one, he's going to do it, he's actually going to do it!
+excited|Behind that door is a room full of trampolines!
+excited|I can see the mountains! Wake up, wake up, you're missing it! They're all pink on top, and there's snow, and, oh, it's like a painting!
+excited|We've got the keys! Our own place! Let's order noodles and eat them on the floor, and then I want to paint every single room yellow!
+excited|My turn, my turn! Hand me the controller!
+excited|They want us to open for the main act. Us! We've been rehearsing in a garage with a leaky roof, and now there'll be lights and a real stage!
+excited|Fresh powder, blue sky, no lines at the lift. What are we waiting for?
+excited|Is that the drumroll? That's the drumroll! Squeeze my hand! No, harder, I need to know this is real!
+excited|The eggs are hatching! One of them's got a little beak poking out, and it's peeping, and I've been crouching here for an hour and I don't even care!
+excited|I'm in! I got in! Full scholarship!
+sad|It's raining on the picnic blanket, and nobody's coming. I made enough sandwiches for twelve.
+sad|I heard our song in the supermarket, right there between the cereal and the tea. I had to leave my cart and walk outside for some air.
+sad|Dad doesn't whistle anymore.
+sad|The old oak came down in the storm. We carved our names in it when we were nine, and now it's just, um, a stump and a lot of sky.
+sad|I don't blame you. I just wish it had gone another way.
+sad|They laughed at my drawing. I pretended it was funny too, and then I folded it up really small and put it at the bottom of my bag.
+sad|Somewhere along the line, I stopped being the person you called. And I noticed. I noticed every single time the phone didn't ring.
+sad|His chair's still pulled out.
+sad|I rehearsed what I'd say if I ever saw you again. It was a good speech, too. And then you smiled at me, and I forgot all of it.
+sad|You can take the lamp. I never liked it as much as I said I did, and it'd only make me think of you.
+sad|I got the letter this morning. It starts with, we regret to inform you, and I didn't really read the rest.
+sad|My little sister asked me when things will go back to normal, and I didn't know what to tell her. So I just braided her hair and said, soon.
+sad|All that work, washed away in one night.
+sad|There used to be a lot of noise in this house. Doors slamming, somebody yelling about the bathroom. I'd give anything for a bit of that noise.
+sad|It's always me who apologizes first, and I think I've run out of ways to do it.
+sad|We only had one summer, really. It went by so quickly, and I spent half of it worrying about it ending.
+sad|Maybe next year, then.
+tender|Good morning, sunshine. I let you sleep in, because you looked so peaceful. There's porridge on the stove, with the cinnamon you like.
+tender|Come on, let's get you home.
+tender|It's a brave thing, asking for help. I'm so glad you picked me. We'll sort this out together, one little piece at a time.
+tender|I know you miss her. She'd be so proud of the person you're turning into.
+tender|You forgot your lunch, so I brought it over. And I put a note in there, but don't read it until you're alone, okay?
+tender|Hold still, there's an eyelash on your cheek. Now make a wish.
+tender|There, there, I know. New shoes, new school, new everything. It's a lot, isn't it? But I'll be standing right here at three o'clock.
+tender|Dream of something nice.
+tender|I don't need flowers or a fancy dinner. Honestly, just this, your feet on my lap and the rain on the window, is more than enough for me.
+tender|You were never a burden. Not once, not for a single second.
+tender|Let me brush your hair, the way your grandma used to. Tell me if I pull too hard, all right?
+tender|Aw, sweetie, everyone forgets their lines sometimes. You know what I saw? I saw you smile and keep going, and that takes real courage.
+tender|You're safe now, little bird. We'll fix that wing.
+tender|I'll keep the hallway light on for you tonight, and I'll leave the door open just a crack. If you need me, whisper, and I'll hear you.
+tender|You've got such a kind heart. Please be as kind to yourself as you are to everybody else.
+tender|Hush now. Just rest.
+tender|Whenever I hear that old waltz, I think of you teaching me in the living room, with my feet on top of yours, going round and round.
+teasing|You packed sunscreen, sunglasses, and three kinds of sandals. We're going to Scotland, sweetheart. In November.
+teasing|Is that jealousy I smell, or did you burn the toast again?
+teasing|Relax, I only told, like, six people. Seven, if you count the dentist. She laughed so hard she had to put the drill down.
+teasing|Hey, no peeking!
+teasing|You know what I admire about you? You're never afraid to be wrong. Loudly, in public, and with a pointer in your hand.
+teasing|Psst, your fly's open. Ha, made you look!
+teasing|Let me get this straight. You climbed onto the roof to get the ball, and then you needed someone to come rescue you and the ball?
+teasing|Oh, I'm sorry, did my victory interrupt your bragging?
+teasing|For a man who's never lost at cards, you're sitting on an awful lot of spades there, mister. Stand up. Go on, stand up!
+teasing|Your phone's been buzzing for ten minutes. Somebody's popular. Is it the cute one from the climbing gym, or is it your mother again?
+teasing|I bet you a dollar you can't keep a straight face. See? You're cracking already!
+teasing|Go on, flex for us, hero.
+teasing|A salad? You? Who are you, and what have you done with my best friend? Quick, tell me something only the real one would know.
+teasing|You told her you like jazz. You! The guy who once called a trumpet a shouty tube. This is going to be so much fun to watch.
+teasing|Mhm, mhm, and then the dog ate it, and then the dog got abducted. Please, go on, I'm riveted.
+teasing|Careful, if you smile any wider your face might get stuck that way.
+teasing|So that's what you look like when you've been up since dawn. Kind of like a hedgehog. A grumpy, handsome hedgehog.
+teasing|Too slow! That slice is mine now.
+teasing|I'll give you the remote if you say, out loud, that I have superior taste in everything. Movies, music, friends, all of it. I'm waiting.
+teasing|Somebody's got a crush, somebody's got a crush! You just walked into a glass door smiling, so don't even try to tell me otherwise.
+neutral|Sure, I can swap shifts with you on Saturday, as long as you take my Monday. I've got a thing in the morning anyway, so it works out.
+neutral|Is this chair taken?
+neutral|The vacuum's making that noise again, so I emptied the bag, cleaned the filter, and, well, it's still making that noise.
+neutral|I always forget which way the clocks go. Spring forward, fall back, so... we lose an hour, right?
+neutral|Beige would work. Or, um, a pale green.
+neutral|The soup needs another ten minutes, and the bread can go in now. If you could set the table, that'd be a big help.
+neutral|My yoga teacher has this very slow voice, and I'm never sure if I'm relaxed or just waiting for the next word.
+neutral|Two sugars, no milk, thanks.
+neutral|We measured the hallway, and the couch should fit if we take the legs off first. It'll be tight around the corner, though.
+neutral|I ran into your old teacher at the hardware store. She asked how you were, and I said you'd moved up north and were doing pretty well.
+neutral|Oh, that's just the fridge humming.
+neutral|Whoever's last out, please switch off the lamp in the hallway.
+neutral|There's a shortcut behind the church, but it's muddy this time of year. Unless you've got boots with you, I'd stay on the pavement.
+neutral|The password hint just says usual, which would be useful if I remembered what my usual was back in 2015.
+neutral|I'll have the mushroom risotto, please, and could I get the dressing on the side?
+neutral|I don't watch much TV these days. I'd rather listen to something while I fold clothes or chop vegetables, so it's mostly podcasts now.
+neutral|She's either in the garden or the garage.
+neutral|Technically, a tomato's a fruit, and so is a cucumber. But if you put them in a fruit salad, nobody's going to thank you for it.
+neutral|Remind me to buy stamps.
+neutral|The appointment only took ten minutes, but I spent an hour in the waiting room, reading a magazine about boats. I don't even like boats.
+neutral|You can borrow my bike if you want. The front brake's a bit soft, so just give yourself extra room at the lights.
+neutral|Yeah, no, I meant the other bridge, the old stone one.
+happy|My plant has a new leaf! A tiny, curly, bright green one! I've had her for two years and she's never done this before.
+happy|Oh, I just love weddings. The vows, the speeches, the uncle who can't stop dancing. I cried twice, and I barely even know the couple.
+happy|You two made up! Good, I'm so relieved!
+happy|This might be the coziest cabin I've ever seen. There's a wood stove, a stack of old puzzles, and a window seat that's exactly my size.
+happy|Mission accomplished!
+happy|I finally beat that level! It took me three weeks and a lot of muttering, but I did it, and I did it with one life left!
+happy|The baker threw in an extra croissant, just because I said I liked her earrings.
+happy|Look at us, all grown up, with jobs and houseplants and matching wine glasses. Who would've thought? I'm so happy we stayed friends.
+happy|Yes, yes, a thousand times yes!
+happy|My mom called just to tell me a joke. She messed up the ending, and then she couldn't stop laughing, and then I couldn't either.
+happy|There's a hammock in the garden, there's lemonade in the fridge, and my phone's switched off until Monday.
+happy|I had my doubts about camping, but waking up to that view? With the mist coming off the water and the smell of coffee? I'm converted.
+happy|Your present arrived, and it's exactly my kind of weird. I love it!
+happy|The choir sounded gorgeous tonight. I got shivers during the slow one, the kind that go right down to your toes.
+happy|High five! We make a great team.
+happy|I paid off the last bit of my loan today. It's just a number on a screen, but I walked out of that bank feeling about ten feet tall.
+happy|Grandma's jigsaw is finally done, all two thousand pieces, and the missing one was in her cardigan pocket the whole time.
+happy|Ooh, a rainbow! A double one!
+happy|I'm so pleased with how the kitchen turned out. The yellow tiles, the open shelves, that little hook for my apron... I keep going in there just to stand around.
+excited|I just felt the baby kick! Give me your hand, quick, right here, wait for it, wait for it... There! Did you feel that?
+excited|It's a boy, it's a boy!
+excited|They've opened the gates! Run! No, wait, I dropped my shoe! Never mind the shoe, just run!
+excited|I'm bouncing off the walls here! In less than an hour, my sister's going to walk out of that airport, and I haven't hugged her in two years!
+excited|A secret passage! Behind the bookcase! I knew this house was hiding something!
+excited|You got me a drum kit? A whole drum kit? Oh, the neighbors are going to hate me, and I'm going to be so, so good!
+excited|Faster, faster, we're almost at the top!
+excited|I can hear the ocean! Roll the windows down, I can smell it, too! Last one in the water buys the ice cream!
+excited|Okay, don't freak out, but I think we just discovered a new comet. I've checked the charts four times, and it isn't on any of them!
+excited|Unbelievable! From the halfway line! What a goal!
+excited|New shoes, new racket, new me! Let's play!
+excited|I've got it, I've got it! We turn the whole bookshop into a maze, and at the center there's a big armchair and a cake!
+excited|The lights just went down, the curtain's twitching, and I've got a huge bag of popcorn. This is the greatest night of my life!
+excited|Somebody pinch me!
+excited|Oh wow, oh wow, the glassblower let me try it! I made a little blue bird! It's lopsided, but I made it, out of actual melted glass!
+excited|Swing me around again! Again, again!
+excited|My story's getting published! In a magazine! With my name on it, printed on paper, that strangers will read on the bus!
+sad|I baked his favorite cake anyway. I don't know why. I guess I didn't want the day to go by as if it were any other Thursday.
+sad|It's just so quiet without the dog.
+sad|I told everyone I quit, but the truth is, they let me go. I've been walking around the park all day so nobody at home would ask.
+sad|When I was packing up her kitchen, I found all the birthday cards I'd ever sent her. She'd kept them in the drawer with the good spoons.
+sad|Nobody told me the party was tonight.
+sad|I really believed we'd make it this time. We had the lead, we had the crowd, and it slipped away in the last minute.
+sad|You don't have to pretend. I can tell you've already made up your mind.
+sad|Some days I'm all right, I really am. And then I see somebody wearing the same green raincoat, and my heart just drops.
+sad|I'm not upset. I'm just disappointed.
+sad|The theater's being torn down in the spring. I had my first kiss in the back row, and my first job at the ticket booth. It's silly to be sad about a building, isn't it?
+sad|We drifted, that's all. No big fight, no slammed doors. One day I looked up, and you weren't there.
+sad|I can't remember her voice anymore.
+sad|I saved the voicemail, and sometimes, late at night, I play it back. It's only him asking if we need bread, but it's him.
+sad|Winter's so long this year, and I can't seem to get warm.
+sad|He walked me to the platform, and neither of us said what we were thinking. The train pulled out, and I watched him get smaller and smaller.
+sad|I drew him a picture of us, and he left it on the bus.
+sad|Honestly? I thought turning thirty would feel different. I thought I'd have figured out something by now. Anything, really.
+tender|You did the best you could with what you knew back then. Please don't be so hard on that younger you. She was trying, too.
+tender|Close the laptop, dear. It'll keep.
+tender|Shh, I'm here. The storm's moving off already, listen. Count with me between the flash and the rumble. See? It's getting farther away.
+tender|I sewed the button back on your coat, and I put a little spare one in the pocket.
+tender|That's it, nice and slow. One foot, then the other. I'm holding the back of the seat, and I won't let go until you tell me to.
+tender|Thank you for being so gentle with my grandfather. He hasn't smiled like that in months.
+tender|My darling girl, look at you.
+tender|You can tell me anything, you know. I won't be shocked, I won't be cross, and I won't tell a soul unless you want me to.
+tender|I'd rather have a slow afternoon with you than a trip around the world with anybody else.
+tender|Rough night? Come in, come in. I've got soup, dry socks, and a very comfy couch, and you don't have to say a word.
+tender|Here. I cut the crusts off.
+tender|The flowers you planted for her are blooming, by the way. I thought you'd like to know. I took a picture, whenever you feel like seeing it.
+tender|Don't rush your goodbye. We'll wait in the car as long as you need.
+tender|You always notice when somebody's left out, and you always pull up another chair. It's one of the things I treasure most about you.
+tender|Feeling better, poppet? Your fever's down.
+tender|When I'm with you, my shoulders drop and I breathe more easily. I don't think I ever told you that, so I'm telling you now.
+tender|It's been a year today, hasn't it? I lit a candle this morning. I didn't want you to think you were the only one remembering.
+teasing|Whoa, slow down there, chef. You boiled an egg. Let's not start printing the cookbook just yet.
+teasing|I see you've chosen chaos today.
+teasing|You alphabetized your spices. Of course you did. Tell me, does the cumin know it's not allowed to sit next to the vanilla?
+teasing|Somebody has a very guilty look on his face, and somebody has frosting on his elbow. How does that even happen?
+teasing|Aww, he brought a map! An actual paper map! Are we looking for pirates, or are you just worried about the battery?
+teasing|Is that a mustache, or did you drink cocoa?
+teasing|You flinched! It's a balloon, tough guy!
+teasing|Now, I'm no expert, but I'm fairly certain the tent's supposed to be standing up. Yours looks more like a very sad pancake.
+teasing|My sources tell me you cried at the school play. My sources also took a video. My sources might be your mother.
+teasing|Ha! Checkmate, my friend.
+teasing|You've got two choices: apologize to my cactus, or do the dishes. And he's very sensitive, so make it sincere.
+teasing|Remember when you said, and I quote, how hard can it be? Good times. Anyway, the plumber's here.
+teasing|So humble! So modest! Only mentioned the marathon nine times since breakfast!
+teasing|Oh, you're helping now? How lovely. We finished an hour ago, but please, do go on lifting that one very light pillow.
+teasing|What's this in your search history? How to look cool while waving?
+teasing|I'd ask what took you so long, but I can see the donut sugar on your jacket, so I think I've cracked the case.
+teasing|Careful, your heart's showing.
+teasing|You like her, you like her, you want to share your umbrella with her! Oh, hush, I'm allowed, I'm your sister. It's in the contract.
+teasing|Nice parking. Is the other half of the car joining us later?
+teasing|I'm just saying, if we get lost in the woods, I'm eating your snacks first. You've got the good ones. I peeked.
+neutral|Leave the package with the woman downstairs. She's home most afternoons, and she's got a soft spot for delivery drivers.
+neutral|Gosh, is it October already?
+neutral|I'm trying to cut back on coffee, so I switched to green tea in the afternoon. The headaches were bad for a week, and then they went away.
+neutral|From here you can see the bell tower, the harbor, and on a clear day, a bit of the coast across the water.
+neutral|The rent goes up in March, so we should probably decide by then if we're staying. I like the area, but that kitchen's awfully small.
+neutral|Plain yogurt, not vanilla.
+neutral|I counted eleven steps down to the cellar, and the light switch is on the left, behind the coats.
+neutral|My brother's the tidy one. I'm more of a, how do I put this, a person who knows roughly where everything is.
+neutral|Try unplugging it for thirty seconds.
+neutral|When the timer goes off, take the lid away and give it a gentle stir. If it's sticking, add a splash of water.
+neutral|The new guy seems nice. Quiet, but nice. He brought his own mug on the first day, so I guess he's planning to stay.
+neutral|It's supposed to clear up by Friday.
+neutral|What was the name of that island, the one with all the goats? We passed it on the boat, right after the lighthouse.
+neutral|I'd rather not drive in the dark if we can help it. My glasses are old, and everything gets kind of blurry around the headlights.
+neutral|She's got a dozen cousins, and I've met maybe three of them.
+neutral|The book's better than the film, though the film's got better music. If you've only got a weekend, just watch the film.
+neutral|Do we need a reservation, or can we just show up?
+neutral|I usually buy the ugly vegetables, the bent carrots and so on. They're half the price, and once they're chopped up, who can tell?
+neutral|Well, the first week's mostly paperwork. After that you'll shadow someone for a few days, and then they'll give you your own desk.
+neutral|Those are my running shoes. The gardening ones are by the back door.
+neutral|I thought it was a hawk at first, but it's just a really big pigeon.
+neutral|Let me double-check the address before we leave, because last time we ended up at a car wash on the other side of town.
+happy|I can't stop humming! It's that tune from the carousel, the jolly one. It's been in my head since Sunday, and I'm not even mad about it.
+happy|Welcome home, stranger!
+happy|We got the garden plot! It's only a patch of dirt right now, but give me until June. There'll be beans, and squash, and butterflies everywhere.
+happy|You kept my postcard on your fridge? All this time? Oh, that makes me so happy!
+happy|Hey, I got a compliment on my singing today, from a stranger, on the stairs!
+happy|My nephew calls me his favorite grown-up. I asked him why, and he said it's because I know a lot about sharks. I'll take it!
+happy|Pudding for breakfast. No regrets!
+happy|The surgery went well, and she's already bossing the nurses around, so that's how you know she's going to be just fine.
+happy|Oh, what a cheerful little shop! Look at the bells, and the painted spoons, and that enormous orange cat asleep on the counter!
+happy|I finished my first novel last night. Reading, not writing, but still! It's the first one I've finished since school, and I loved every page.
+happy|You're glowing! Go on, what happened?
+happy|I love that we still do this. Same bench, same terrible coffee, same Thursday, ten years in a row.
+happy|The power came back on, just in time for the finale! The whole building cheered, you could hear it through the walls!
+happy|My feet are sore, my cheeks hurt from smiling, and there's confetti in my shoes. That was the best wedding I've ever been to.
+happy|Ahh, the first sip. Perfect.
+happy|He proposed with a ring made out of a paperclip, because the real one was stuck in the mail, and I wouldn't change a single thing about it.
+happy|Nobody argued about directions, nobody forgot the snacks, and we even beat the traffic. It's a miracle!
+happy|I got my first paycheck, and I'm taking my parents out to dinner. They keep saying it's too much, but you should see them reading that menu.
+happy|Those boots look fantastic on you!
+excited|A baby goat just jumped on my back! There's a goat on my back! Take a picture! This is the best farm in the entire world!
+excited|Boarding! They're boarding our row!
+excited|You know the abandoned roller rink? They're opening it again! With the disco ball! I've already dug out my old skates and my sparkly jacket!
+excited|I'm on the radio! That's me! Shh, shh, listen, that's my voice coming out of your car!
+excited|Kick your legs, that's it, you're swimming! You're doing it, you're actually swimming, all by yourself!
+excited|It's nearly sunrise! Up, up, up, get your boots on! If we hurry, we'll reach the top just as the light comes over the ridge!
+excited|One hundred percent! I got one hundred percent!
+excited|Look at the size of that pumpkin! It's bigger than me! It's bigger than the car! Can we take it home? How would we take it home?
+excited|He's coming, hide, hide! Lights off, everybody down behind the sofa, and when I count to three, jump up and yell!
+excited|Woohoo, last day of exams!
+excited|Oh, I'm so nervous, I'm so thrilled, I don't know what to do with my arms! I'm about to meet the author, and I've loved her since I was seven!
+excited|Next stop, the roller coaster! The big one, with the loops!
+excited|We found water! I heard it before I saw it, and then we came through the trees, and there it was, a whole waterfall, all to ourselves!
+excited|The auction's down to me and one other person! Four hundred, five hundred, come on, come on, give up already!
+excited|Dibs on the top bunk!
+excited|Did you know they've got a room where you can touch a real piece of the moon? The moon! I've been in line for an hour, and I'd wait ten more!
+excited|She's pulling the sword out! It's moving! Keep going, keep going!
+sad|I still set the alarm for her medicine. Six o'clock, every evening. I can't bring myself to delete it.
+sad|I'm homesick, I think. That's all.
+sad|There was one cupcake left, with my name on it, and somebody had already taken the candle off. I don't think they even noticed I was late.
+sad|Every time I walk past your old apartment, I look up. There's a different curtain now, and a bicycle on the balcony.
+sad|I guess I'm just not the kind of person people stay for.
+sad|He was the last one who knew me when I was small. There's nobody left now who remembers our kitchen, or the song about the fox.
+sad|It broke. It was my mother's, and it broke.
+sad|The team's splitting up after this. Everyone's got new projects, new cities, and I'm happy for them, I am. I just wish we'd had one more year.
+sad|She doesn't laugh at my jokes these days. She just nods and goes back to her book.
+sad|I used to think if I was good enough, quiet enough, helpful enough, he'd come back. I was eight. I don't know why it still stings.
+sad|The nest's empty. They all flew off.
+sad|I've written this message nine times and deleted it nine times. There isn't a gentle way to say it, so... I'm not coming home for the holidays.
+sad|It wasn't even a big thing. The jar wouldn't open, and I just sat down on the kitchen floor and cried.
+sad|You always said we'd go back one day, and I believed you. I kept the ferry tickets in my wallet until they fell apart.
+sad|I don't fit in here. I've tried, I really have.
+sad|All day long I acted cheerful, and now my face is tired. Can we just sit here with the lights off for a bit?
+sad|They took the piano away this morning. You can still see the dents in the carpet.
+tender|I know it's late, and I know you're scared about tomorrow. So let's do something simple. Tell me three good things, and I'll tell you mine.
+tender|You smell like sunshine and grass.
+tender|Would you like me to stay until you fall asleep? I don't mind. I've got my book, and this chair's quite comfortable.
+tender|Oh, look at those tiny fingers. Hello, you. We've been waiting such a long time to meet you.
+tender|I found your old bear in the attic, and I stitched his ear back on. He's a bit lumpy, but he's still got that same sweet face.
+tender|You two are the best thing I ever did.
+tender|It isn't silly at all. If it matters to you, then it matters to me, and I want to hear the whole story.
+tender|Let your tea cool first, love.
+tender|I'm sorry I snapped at you this morning. You didn't deserve that. Can I make it up to you with a walk and a warm pretzel?
+tender|You've been carrying everybody else for months. Tonight, let somebody carry you.
+tender|My grandmother used to say that a house remembers laughter. I think this one's going to remember you for a very long time.
+tender|Goodnight, moon-face. I love you.
+tender|Sit, sit, you've been on your feet all day. Let me rub your shoulders, and you can grumble about your boss as much as you like.
+tender|Even on your worst day, I'm still glad you're mine.
+tender|I noticed you didn't laugh much tonight, and that's not like you. You don't have to tell me why. I just wanted you to know that I noticed.
+tender|He'll always be a part of you. It's in the way you tilt your head, and the way you whistle when you cook.
+tender|Welcome back, brave girl.
+teasing|Oh, look, it's the birthday boy, hiding from his own party! Come on out, there's cake, and only thirty people want to sing at you.
+teasing|You? Shy? Since when?
+teasing|I love how you say you'll just have a bite, and then the plate comes back with nothing on it but a fork and a tiny bit of shame.
+teasing|Ah, the famous shortcut. We've now passed the same cow three times, and I think she's starting to worry about us.
+teasing|Did it hurt? You know, when you tripped over your own ego?
+teasing|Beg all you like, I'm not telling you the ending. Okay, fine, one clue. Somebody gets a haircut.
+teasing|You call it a nap, I call it four hours of snoring with your mouth open. I put a grape on your forehead. You never noticed.
+teasing|Ta-da! I win again. Shocking, I know.
+teasing|Don't pout, you look like a frog.
+teasing|Hmm, let me check my very busy schedule. Nope, sorry, I'm booked solid with not helping you move that wardrobe.
+teasing|If you wanted to hold my hand, you could've just asked, you know. You didn't have to invent an entire icy sidewalk.
+teasing|Fancy cologne for a trip to the post office. Who works at the post office?
+teasing|Look at mister tough guy, talking to the kitten in a baby voice. Who's a fluffy little button? Is it you? Is it you, mister tough guy?
+teasing|I'm only laughing a little. Well, a medium amount.
+teasing|Rock, paper, scissors, best of three. Best of five? Best of seven? You do realize I can do this all day, right?
+teasing|Guess who found your middle school yearbook! Oh, the bangs. Oh, the vest! I'm framing this page and hanging it in the hallway.
+teasing|That's a bold strategy, using a map upside down.
+teasing|You're telling me you've never, not once, sung into a hairbrush? Liar. I've got ears, and that bathroom has an echo.
+teasing|Finders keepers, slowcoach!
+teasing|So when you said you'd assembled the shelf yourself, you meant you held the flashlight while your aunt did it. Got it. Very impressive holding.
+neutral|By the way, your umbrella's still at my place, the yellow one.
+neutral|I might sign up for that pottery course, though it's a bit far. Then again, I said the same about the choir, and I never regretted that.
+neutral|The bus was so full that three of them drove past before one finally stopped.
+neutral|Just the usual, please.
+neutral|Peel the ginger with a spoon, it's much easier than using a knife.
+neutral|I think there's a wasp in the lampshade. I'll open the window and turn the light off, and hopefully it finds its own way out.
+neutral|We've got enough chairs, but we're two forks short.
+neutral|Every August my uncle drives down with a trunk full of peaches. We eat them until we're sick of them, and then we make jam.
+neutral|Does this shade of green go with the rug, or is it too much?
+neutral|She broke her wrist ice skating, so I've been walking her dog in the mornings.
+neutral|It opens inward.
+neutral|You know that feeling when you walk into a room and forget why you came? I've done it four times today, and it's barely eleven.
+neutral|I'd say it's about the size of a shoebox, maybe slightly wider.
+neutral|My landlord's coming to look at the boiler, so I'm working from home until two or so. If you need the car, the key's in the bowl.
+neutral|There's no rush on the report, end of the month is fine.
+neutral|The nearest hospital's in the next town, but we do have a nurse who comes by twice a week, and she's excellent.
+neutral|Oops, wrong floor. We want the ninth.
+neutral|He speaks Portuguese at home, English at work, and some strange mixture of the two when he's tired.
+neutral|I wasn't sure what to bring, so I brought olives.
+neutral|You could soak the pan overnight, or use baking soda and a bit of vinegar. It fizzes, you leave it for a while, and then it wipes right off.
+neutral|Page forty's missing. Weird.
+neutral|I'd call it a hobby, not a job. I fix old radios, mostly, and give them away to whoever wants one.
+happy|I finally fixed the squeaky door! Listen. No, listen! Nothing!
+happy|Your dad's telling the canoe story again, and everybody's already laughing before he even gets to the good part. I love this family.
+happy|The strawberries this year are unreal, so sweet and juicy!
+happy|It's my first day off in three weeks, and I plan to do absolutely nothing.
+happy|Hey hey, look who's walking without crutches!
+happy|I met the loveliest old man on the tram. He was carrying a cake for his wife, sixty years married, and he showed me their wedding photo.
+happy|We're going to be neighbors! I can wave to you from my kitchen!
+happy|Aww, thank you! I made it myself, and yes, it has pockets!
+happy|Oh, that breeze is heavenly. After a week of sweating and sleeping on the floor next to the fan, I could honestly kiss the sky.
+happy|The kids slept through the whole night. The whole night! I feel like a brand new person.
+happy|My tulips won second prize at the fair, and I couldn't be prouder.
+happy|Such good news!
+happy|I love how this city smells after it rains, all wet stone and coffee and somebody's garlic frying three floors up.
+happy|You found my ring! In the garden? Oh, you wonderful, wonderful man!
+happy|Turning forty is fantastic, actually. I've got good friends, good knees, and I've completely stopped pretending to enjoy nightclubs.
+happy|Our song came on in the taxi, and the driver sang along with every word!
+happy|Cheers, everybody! To us!
+happy|It took all summer, but the boat's painted, the sails are patched, and she floats! She actually floats!
+happy|I'm in such a good mood that I even said hello to the pigeons.
+excited|Tickets, passports, snacks! We're ready, we're ready, let's go!
+excited|My hands are sticky, my hair's full of flour, and I've just made the best cinnamon buns of my entire life! Come and taste them while they're hot!
+excited|A shooting star! Did you make a wish? I made three!
+excited|They're bringing out the cake, and it's got sparklers on it!
+excited|Get this: the old man next door used to be an acrobat! In a real circus! And he said he'd teach me how to juggle fire!
+excited|Pick me, pick me!
+excited|I've been saving for two years, and tomorrow I finally get to pick up my motorcycle!
+excited|There's a fox in the garden, and she's got babies! Come quickly, but tiptoe!
+excited|Okay, new plan, forget the hotel! There's a night train with sleeping cabins, and it goes straight through the mountains, and it leaves in forty minutes!
+excited|I just beat my own record! By eleven whole seconds!
+excited|Whoa, look at that lightning! It lit up the entire valley!
+excited|We're live in three minutes, the chat's going wild, and I forgot how to talk! Ha! This is the best kind of nervous!
+excited|Jump! I'll catch you! Jump!
+excited|He signed my guitar! I'm never washing it, I'm never even touching it, I'm putting it in a glass box!
+excited|The museum's got dinosaurs that move! They roar and everything! I know I'm twenty-six, I don't care, get in the car!
+excited|Hurry, the parade's turning onto our street!
+excited|Today's the day! I've circled it on every calendar in the house, I've been up since four, and I've already changed my outfit five times!
+sad|I looked for you in the crowd. I kept looking until the very end.
+sad|The puppy we wanted went to another family. I'd already bought the little red collar.
+sad|It hasn't stopped raining since you left. I know that's only weather. It just feels like the sky's taking my side, for once.
+sad|I can't fix this, can I?
+sad|Everybody else had someone to pick them up.
+sad|She left her reading glasses on the windowsill, folded, like she was coming right back. I haven't moved them. I dust around them.
+sad|I failed. There's no nicer way of saying it.
+sad|He used to save me the crossword. Now the paper comes, and I don't even open it.
+sad|I'm too old for this kind of heartbreak. I really thought I'd be better at it by now, but no, it still knocks the wind right out of me.
+sad|They cut the scholarship, so... I guess I'm going home.
+sad|Please, let me keep the jacket at least.
+sad|The kitten didn't make it through the night. She was so small. I kept her wrapped in my scarf the whole time, so she wasn't cold.
+sad|You sounded so far away on the phone, and I don't mean the distance.
+sad|I keep setting the table for four, and then I have to put one plate back.
+sad|Everything's in boxes now.
+sad|We were going to grow old in that house. I'd picked the spot for the bench and everything. And now there's a sign out front, and strangers walking through the rooms.
+sad|I'm not sure he even knows I'm gone.
+tender|Come here, you've got jam on your nose. There. All clean, my little bear.
+tender|It's only a bit of rain, and I've got you under my coat.
+tender|I'm not disappointed in you, not even slightly. You told me the truth when it would've been easier to hide it, and that means the world to me.
+tender|Sleep now. I'll feed the cat.
+tender|Whatever you decide, I'll be on your side of the table.
+tender|You carry your worries right here, between your eyebrows. Let me smooth them out.
+tender|I put your favorite mug where you can reach it with your good arm. Don't be too proud to call me, okay? Even if it's just for a glass of water.
+tender|We made it through the first week, you and me. That was the hardest one.
+tender|You sang so softly to her that she stopped crying. You're a natural, you know.
+tender|Oh, my dear, you're soaked. Come in and dry off.
+tender|I'm always happy when it's you at the door.
+tender|Every time you laugh, you sound just like your mother did. I thought maybe nobody had ever told you that, and you ought to know.
+tender|Breathe with me. Good. Again.
+tender|When your legs get tired, hop on my back. We've got the whole afternoon, and the ducks aren't going anywhere.
+tender|There's a seat next to me, if you'd like some company.
+tender|I wrote down everything the doctor said, so you don't have to remember any of it. Just hold my hand, and we'll read it together when you're ready.
+tender|You're loved, silly goose. So very loved.
+teasing|Oh no, is the big strong athlete stuck in his sweater again?
+teasing|So that's your alibi? The parrot did it?
+teasing|You waited for me! And you're pretending you didn't! You were just, what, admiring that parking meter for twenty minutes?
+teasing|Dramatic sigh number six. Is there something you'd like to share with the class?
+teasing|I'll believe it when I see it, sunshine.
+teasing|Look at those biceps! Did you carry all those marshmallows by yourself?
+teasing|You named your car. You named your car Gladys. No, I'm not judging, I'm just wondering if Gladys knows about the bicycle.
+teasing|Wrong! But so confident! I almost believed you.
+teasing|Bold words from a man wearing his shirt inside out.
+teasing|You can have your phone back when you tell me who this heart emoji is from. I'm a very patient woman, and I've got snacks.
+teasing|Nuh-uh, I licked it. It's mine.
+teasing|I've seen glaciers get dressed faster than you.
+teasing|Honey, that's not a tan, that's a rash decision.
+teasing|You really thought you could sneak past me with a whole pizza? I can hear a cardboard box from two rooms away. It's my gift.
+teasing|Were you singing to the sourdough? Don't stop on my account, it was just getting to the chorus.
+teasing|Missed me! Missed me again! Are you even aiming?
+teasing|You've got that look. The one where you want a favor but you're going to compliment my shoes first.
+teasing|Look, it's simple. I'm the pretty one, I'm the smart one, and you're the one who carries the bags. Everyone's got a role!
+teasing|What a gentleman. You only let the door hit me a little.
+teasing|Ooh, she texted you back with a full stop. You're in trouble, you're in so much trouble!
+neutral|Lots of people mix up the two stations. Ours is the small one, with the bicycle racks out front and the broken clock.
+neutral|Salt's in the tall jar, sugar's in the short one.
+neutral|I've had this wallet since I was sixteen, and the zipper's only just started to go.
+neutral|Anyway, how's the new job?
+neutral|Wear layers. It's freezing in the morning and practically tropical by two.
+neutral|I'd love to help, but I'm no good with spreadsheets. Ask the woman in accounting, the one with the red glasses. She's a wizard.
+neutral|The choir meets in the basement on Wednesdays, right after the chess club leaves.
+neutral|Turn it clockwise. Other clockwise.
+neutral|I don't eat a lot of meat, but I do make an exception for my grandfather's stew.
+neutral|They've got a jukebox in there, a real one, and it takes these old coins you have to buy at the counter. It's mostly slow songs, which suits me fine.
+neutral|How long does glue like this take to dry, an hour?
+neutral|My phone autocorrected gym to gum, so now she thinks I'm bringing gum.
+neutral|The leak's under the sink, not behind the washing machine. I put a bucket there for now, and I've turned the water off at the wall.
+neutral|There's a queue, but it's moving.
+neutral|We used to have a tortoise. He'd vanish for days, and then you'd find him asleep in somebody's boot.
+neutral|I think the trick with rice is to leave it alone. No stirring, no peeking, just let it steam and find something else to do.
+neutral|Our street's getting new lampposts, apparently.
+neutral|If anyone asks, the spare key's with the lady in number twelve.
+neutral|I'm usually the first one up, so I get about half an hour of quiet. I drink my coffee, I look out at the yard, and that's pretty much my favorite part of the day.
+neutral|She'd prefer an aisle seat, if there's one left.
+neutral|I read the first chapter twice, because I kept thinking about lunch.
+neutral|The moving truck comes at eight, the electrician comes at ten, and somewhere in between I've got to return the old keys. So, um, breakfast might be a banana.
+happy|We've got a little tradition now. Every Sunday, one new recipe, no matter how strange. Last week it was plum dumplings, and oh, they were divine!
+happy|You're all here! All of you! Come in, come in!
+happy|I got a gold star from my physical therapist. An actual sticker. I'm wearing it on my jacket.
+happy|I'm over the moon for you, I truly am!
+happy|There's a cardinal at the feeder, bright red against the snow. Morning, handsome!
+happy|My first customer! She bought two candles and said the shop smelled like her childhood, and I had to pretend I wasn't about to burst.
+happy|Yum! What did you put in this?
+happy|Can you hear that? Crickets! It's officially summer.
+happy|The twins finally agreed on something. They both want to be a banana for Halloween, and I've never sewn anything with such joy.
+happy|No fever, no cough, and I can taste my breakfast again. Hello, world!
+happy|I bumped into an old friend in the cheese aisle, and we talked for an hour.
+happy|That's the nicest compliment I've ever had about my elbows, thank you.
+happy|You know what the best part is? We don't have to leave tomorrow. We've got one more whole day, one more swim, one more plate of those little fried potatoes.
+happy|Bingo! I've never won anything before!
+happy|The stray cat let me pet him today. Only for a second, but he purred!
+happy|What a lovely surprise! I was just thinking about you, I swear, and then the doorbell rang, and there you were with a bag of cherries!
+happy|I'm wearing my lucky socks, the sun's out, and I've got a good feeling about this.
+happy|Our tiny team beat the giants. I'm still giggling about it.
+happy|I went through my old diaries, and past me was hilarious. Dramatic, terrible at spelling, but hilarious. I kind of wish I could give her a hug.
+excited|Look out the window! No, the other window! Hot air balloon!
+excited|I have a date! A real one, on Thursday, with the florist! She said yes before I even finished the sentence!
+excited|We're on the big screen! Wave, wave, wave!
+excited|They picked my design! Out of three hundred! It's going on the side of an actual bus!
+excited|Hear that whistle? That's the steam train! It's coming around the bend!
+excited|I'm going to say it, I'm going to shout it, I don't care who hears: I'm getting a horse!
+excited|Another level! There's another whole level under the castle!
+excited|Oh, oh, oh, I know this one!
+excited|The northern lights! They're green, no, purple, no, everything! Get out of the tent, get out of the tent right now!
+excited|Louder! I can't hear you! Are you ready to dance?
+excited|My sister's plane just landed, and she has no idea I'm here with a giant sign and a tuba player!
+excited|It fits! The key fits! It's turning, it's turning!
+excited|You're telling me there's a museum of chocolate, and you get to make your own, and we're only ten minutes away? Why are we still standing here?
+excited|First place! Me! I've never even been picked first for dodgeball!
+excited|The script's finished, the costumes are ready, and tomorrow night there'll be people in those seats! Real people! I could scream!
+excited|Skates on, helmet on, watch this!
+excited|Your turn's coming up, and the wave's perfect! Paddle, paddle, paddle, now stand!
+sad|I took the long way home so I wouldn't have to pass the school. It's been a year, and I still can't look at that playground.
+sad|Nobody claps when you quit.
+sad|He said he'd write. I've stopped running to the mailbox, but I still listen for it.
+sad|I was so sure this time. I'd even picked out a name.
+sad|My hands aren't what they were. I used to play for hours, and now I can barely get through a scale before they start to ache.
+sad|It's just an old chair, I know. But it's where he sat.
+sad|I didn't get to say thank you. That's what bothers me the most.
+sad|Funny, isn't it? You spend years wanting to leave a place, and then on the last night you can't stop touching the walls.
+sad|She unfollowed me. After eleven years, that's how I found out.
+sad|I can't keep doing this.
+sad|The choir's down to three of us now. We still sing, but there's a hole where the low notes used to be.
+sad|I bought a ticket for you too. I guess I'll just put my coat on that seat.
+sad|Don't turn on the music, please. Not that one.
+sad|All my friends are getting on with their lives, and I'm so happy for them. I just feel like I'm watching it all through a window.
+sad|My birthday came and went. The bank sent me a card, so, there's that.
+sad|I should've turned the car around. I think about it every night, that one red light, and how easily I could've just gone back.
+sad|Oh. I see. Okay.
+tender|It's late, and the roads are icy. Stay here tonight, I'll make up the couch, and we'll have eggs in the morning.
+tender|Mind your head, love. There you go.
+tender|You don't owe anyone a smile today, least of all me.
+tender|I love your freckles. They look like somebody spilled a little bit of autumn on you.
+tender|She's asleep on your chest, and you look terrified to move. You're doing beautifully. Just breathe, she likes the sound of it.
+tender|I'll wait up for you. I always do.
+tender|I brought you peonies, because you told me once, years ago, that they were your wedding flowers.
+tender|If you're scared, then we'll be scared together, and we'll go in anyway, holding hands.
+tender|Hey. You matter to me.
+tender|You kept him warm, you kept him fed, and you loved him his whole life. That's all any old dog could ever ask for.
+tender|Here's a spoonful of honey for that throat. Don't try to talk.
+tender|I can't take the pain away, but I can sit here and hold the bucket.
+tender|Remember, a slow day is still a day. You got up, you washed your face, and you opened the curtains. I call that a good start.
+tender|Look at me. You're not too much. You never were.
+tender|Shall I read you one more chapter? Just a short one, and then lights out.
+tender|I like it best when we're both reading, and nobody's talking, and every so often you reach over just to check that I'm there.
+tender|Bundle up, my dear.
+teasing|Is it just me, or did you put on lipstick for the plumber?
+teasing|Yes, yes, you're very mysterious. You've also got spinach in your teeth.
+teasing|You're going to need a bigger plate, or a smaller appetite, or possibly a wheelbarrow.
+teasing|Hey, sleeping beauty, the movie ended an hour ago. You missed the twist, the kiss, and the part where I drew whiskers on you.
+teasing|Mwah! There, now you've got glitter on your cheek. Forever.
+teasing|You went to the gym? Voluntarily? With your actual body?
+teasing|Pop quiz! What did I just say? Uh huh. That's what I thought, daydreamer.
+teasing|I'd help, but watching you fight with that deck chair is the best entertainment I've had all summer.
+teasing|Twenty bucks says you cry before the opening credits are over.
+teasing|You brought your own hot sauce to my grandmother's house. You're either very brave or you've never met my grandmother.
+teasing|Ooh, touchy!
+teasing|Don't worry, your secret's safe with me and the entire bowling team.
+teasing|Has anyone ever told you that you're terribly charming? No? Hm. Well, there's probably a reason for that.
+teasing|Go fish. And quit looking at my cards, I can see your eyes in the spoon!
+teasing|Oh, I get it. When I'm late, it's rude, but when you're late, it's traffic. How convenient!
+teasing|Wow, a whole push-up. Do you need to lie down?
+teasing|Your horoscope says you'll be generous today, so I'll have the large one, with extra whipped cream.
+teasing|You blinked. I win. That's how staring contests work, darling, I don't make the rules.
+teasing|I'm not lost, you're lost. I'm exploring. And if you'd stop smirking for one second, you could explore with me.
+teasing|Catch! Oh. Well, we'll work on that.
+neutral|The weird thing about jet lag is that I'm wide awake at three, making toast, and then completely useless by the middle of the afternoon.
+neutral|Aisle six, next to the pasta.
+neutral|I had a quick look at the contract, and it seems pretty standard. There's one odd clause about pets on page nine, so maybe ask them what that's about.
+neutral|Oh, before I forget, your mother rang.
+neutral|These glasses are for distance, and the other pair's for reading. Or is it the other way around? No, that's right, distance.
+neutral|Voice message is easier for me.
+neutral|I'm not much of a gardener, to be honest. I put things in the ground, I wish them luck, and whatever survives gets to stay.
+neutral|Hold on, I'll grab a pen.
+neutral|They moved the farmers' market to the square behind the courthouse. Same vendors, same hours, but now there's shade, and a fountain where you can rinse your fruit.
+neutral|You'd need a permit to fish there, I'm pretty sure.
+neutral|It's a five-hour drive, so we could either leave right after breakfast or break it up and stay the night somewhere halfway. There's a decent motel near the quarry.
+neutral|About yea big, with a handle.
+neutral|I tend to agree with her, actually. The logo's fine as it is, and changing the colors now would mean reprinting all of the boxes.
+neutral|Is it recycling this week, or the regular bins?
+neutral|I used to be terrified of flying, and then I had a job where I did it twice a month. Now I'm usually asleep before we even leave the ground.
+neutral|He'll be a while yet.
+neutral|My great-grandmother came over on a cargo ship with one trunk and a sewing machine. We've still got the sewing machine, and it still works.
+neutral|If the cheese has gone hard at the edges, just grate it. It's perfectly good for soup, or on top of a baked potato.
+neutral|So far, so good.
+neutral|She wants the invitations to go out by the twentieth, which gives us, let's see, nine days. That's enough, as long as nobody changes the guest list again.
+neutral|There's a rehearsal at seven, but the brass section doesn't need to be there until eight.
+neutral|I've noticed the crows around here recognize people. The man at the kiosk feeds them peanuts, and every morning there's a whole row of them waiting on his roof.
+neutral|Honestly, I'd just buy a new one. By the time you've paid for the parts and somebody's labor, you're nearly at the same price.
+happy|Oh, you should smell this kitchen right now! Butter, vanilla, orange peel... I'd live in here if somebody brought me a pillow.
+happy|Phew, we made it!
+happy|I just got back from my morning run, and I saw two deer, a hedgehog, and a man playing the bagpipes to the sea. What a world!
+happy|Isn't she gorgeous? Eight pounds, a full head of hair, and a yawn that takes up her whole face. I've been an aunt for six hours, and I'm already hopeless.
+happy|A whole hour early! We've got time for dessert!
+happy|I started the day in a bad mood, and then a kid at the crosswalk told me I looked like a wizard. Best compliment ever. I've been beaming ever since.
+happy|Yippee, it's payday!
+happy|After all that worrying, the interview was just a nice chat. We talked about soup for ten minutes, and at the end she said, see you on Monday!
+happy|I can finally touch my toes!
+happy|Your garden's a little paradise, truly. I could sit under that plum tree all day long, listening to the bees and pretending I don't have emails.
+happy|Everything's better with you here. Even the queue at the post office was fun, and I didn't think that was legally possible.
+happy|Sweet, sweet victory!
+happy|They brought out a cake with sixty candles, and Grandma blew them all out in one go. The whole restaurant cheered, and she took a bow. She's magnificent.
+happy|My shoulders feel like jelly. That massage was pure joy.
+happy|I repaired the old record player, and the very first song that came on was the one my parents danced to at their wedding. They're dancing to it right now.
+happy|Snuggled up, cocoa in hand, not a single alarm set for tomorrow. Bliss.
+happy|I love our weird little book club. We spent five minutes on the book and two hours on whether a hot dog's a sandwich, and I laughed so much I got the hiccups.
+happy|The lake's like glass this morning, and we've got it all to ourselves!
+excited|Oh my goodness, the envelope's thick! Thick is good, right? Thick means yes! Okay, I'm opening it, I'm opening it, somebody hold my other hand!
+excited|Lights, camera, action!
+excited|We cracked the code! Every third letter! It spells out an address, and it's right here in this town, and I've already got my coat on!
+excited|I'm going to be on that stage in one minute! One minute! I can hear them stomping their feet out there, and oh, my heart's going like a drum!
+excited|Free samples! Go, go, go!
+excited|They've just let the baby turtles go, and they're all scrambling for the water! Come on, little guy, you've got this, keep going, keep going!
+excited|Mom! Mom! I lost a tooth!
+excited|You'll never believe what they found under the old church. A mosaic! Roman! With fish on it! And they're letting volunteers help with the brushing, and I'm one of them!
+excited|Do it again, do the thing with the coin!
+excited|A trip around the world, by boat, for ninety days! I entered that contest as a joke, and they just rang me, and I screamed so loud the neighbors came over!
+excited|Faster than that! Pedal like you mean it!
+excited|The first copy's here, fresh from the printer, and it smells amazing! That's our cover! That's our name! Quick, open it, let's find all the spelling mistakes!
+excited|Look what I can do!
+excited|There's a jazz band playing on the roof across from us, and the whole block's out on their balconies dancing! Bring the lemonade, bring the chairs, bring everybody!
+excited|I've got butterflies, I've got the ring, and she's walking up the hill right now! Wish me luck!
+sad|I went to call you when I got the news, and my thumb was already on your name before it hit me. I just sat there, looking at your picture.
+sad|I don't belong anywhere, it feels like.
+sad|He's in the next room, and I miss him. I don't know how to explain it any better than that. We're in the same house, and I miss him.
+sad|Three years of letters, and not one answer.
+sad|I packed your things into two boxes, and it took me all day, because I kept stopping to remember where each one came from.
+sad|Nobody even asked.
+sad|My grandfather's hands used to be so steady. Today I had to button his shirt for him, and he looked out the window the entire time, and I pretended not to notice.
+sad|The show's been cancelled. We only sold nine seats.
+sad|I wanted to be happy for her. I smiled, I hugged her, I said all the right words, and then I went to the bathroom and ran the tap so no one would hear me.
+sad|Not this time, I'm afraid.
+sad|There's a height chart on the door frame, all of us in pencil, right up until that one spring. We have to paint over it before the new people come.
+sad|You promised, Dad.
+sad|I'd give back every single trophy for one more morning in that noisy little kitchen, with the radio on and everybody late for something.
+sad|I don't think they'll find him now. It's been nine days, and it's so cold out, and he's just a small cat.
+sad|It gets dark so early now, and the evenings feel endless. I turn on all the lamps, I put on the kettle, and there's still this ache I can't name.
+tender|You were talking in your sleep again. Something about a boat. You sounded happy, so I just listened, and tucked your foot back under the covers.
+tender|Easy does it. Lean on me.
+tender|I know you wanted to win. And I know it stings right now. But I watched you help that other girl up off the ground, and I've never been prouder.
+tender|Oh, your poor little paw. Let's see.
+tender|You can put it down now, whatever it is you've been holding on to. I'll keep an eye on it. You just close your eyes for a while.
+tender|There's my girl.
+tender|I made a playlist for your long drive. It's all the songs we used to sing on the way to the coast, so you won't feel so far from home.
+tender|Take my gloves, they're still warm.
+tender|When I look back on this year, I won't remember the hard parts first. I'll remember you, in that awful yellow raincoat, bringing me soup.
+tender|No, no, don't apologize for crying. Not with me.
+tender|He was a good man, and he adored you. Every time you left the room, he'd turn to me and say how lucky he was. Every single time.
+tender|I'm listening. Go on.
+tender|Let's leave the big questions for the morning, sweetheart. Things look softer in daylight. For now, there's a clean pillow, a glass of water, and me.
+tender|Your voice is shaking. Come, sit, you're among friends.
+tender|I hope you find somebody who saves you the crispy bits, and who learns how you take your tea, and who never makes you feel small. You deserve all of that.
+teasing|Let me guess, you were just resting your eyes. For three hours. With your face on the keyboard. I can still read the letter G on your forehead.
+teasing|Is that a pout? That's a pout!
+teasing|I asked for one small favor, and you've sighed like a Victorian ghost about it all afternoon. It's a light bulb, my dear, not a quest.
+teasing|Look who's suddenly interested in ballet!
+teasing|You've been winning for four whole minutes and you've already given two speeches. Would you like a podium? A little flag? Perhaps an anthem?
+teasing|Nice try, mister.
+teasing|I hid your birthday present, and no, I'm not telling you where. You're getting colder. Colder. Oh, you're standing in a blizzard now.
+teasing|Admit it, you only came for the cheese.
+teasing|You said you were an excellent swimmer. You did not mention that you'd be wearing a nose clip, two floaties, and an expression of pure terror.
+teasing|Aw, did that hurt your feelings? Here, have a pickle.
+teasing|Oh, I'm sure she was looking at you. It had nothing to do with the enormous seagull that was about to land on your head.
+teasing|Go on, I dare you!
+teasing|You have the nerve to call me bossy, while you're reorganizing my dishwasher? Put that spoon down and step away from the rack.
+teasing|Did you miss me, or just my cooking? Think carefully before you answer.
+teasing|He's got moves! Terrible ones, admittedly. Something between a flamingo and a folding chair. But he's got them, and he's not afraid to use them.
+teasing|You're lucky you're pretty.
+teasing|Tell me again how you're a morning person. I want to hear it while you're pouring orange juice into your cereal with your eyes closed.
+teasing|Boo! Ha, you should've seen your face!
+teasing|Fine, you can sit next to me. But the armrest's mine, the blanket's mine, and if you spoil the ending, I'm selling your bicycle.
+teasing|Ah yes, the old left my wallet at home trick. A classic. You do it with such grace, too, it's almost a shame to laugh.
+neutral|Most of the furniture came from my aunt's attic. That dresser's older than both of us, and the mirror, well, the mirror's a little cloudy, but I like it.
+neutral|Up to you, really.
+neutral|Is the projector supposed to blink like that?
+neutral|I'll be honest, I don't understand the offside rule. It's been explained to me at least five times, twice with salt shakers, and it just slides right out of my head.
+neutral|Both, if there's room.
+neutral|The pharmacist said to take it with food, once in the morning and once before bed.
+neutral|You'll hear a click when the seat belt's in properly. If there's no click, pull it out and push it back in, because that one's a bit stubborn.
+neutral|Pull over here, this is fine.
+neutral|I wrote the wrong date on the form, so they mailed the whole thing back to me.
+neutral|Her accent's from the coast, I think. She says bath and grass with that long sound, and she calls everybody petal, even the bank manager.
+neutral|It smells like someone's having a barbecue.
+neutral|I like to shop right before closing. It's quiet, the bread's marked down, and the fellow at the register always tells me what he's cooking that night.
+neutral|Not that I'm aware of, no.
+neutral|The tide pools are best around noon, when the water's low and you can see all the way to the bottom. Just watch your footing, the rocks are slick with seaweed.
+neutral|A quarter of the class is out with the flu, so the quiz is on Monday instead.
+neutral|Is it spelled with a K or a C?
+neutral|I've got a spare monitor, if yours is still flickering. It's not huge, but the picture's sharp, and it beats squinting at a laptop from morning till night.
+neutral|These would go nicely with rice, I imagine.
+neutral|Whenever we play charades, he picks a film nobody's heard of. Then he gets cross that we can't guess it. It's sort of a holiday tradition by now.
+neutral|I'm on the third floor, the door with the wreath.
+neutral|There were thirteen of us in the van, plus a tuba, so I spent most of the journey with somebody's elbow in my ribs and a hat on my knees.
+neutral|She'll need the exact measurements before she cuts the fabric.
+neutral|I've stopped buying strawberries in winter. They look nice enough, but they taste like cold water, and you end up putting sugar on them anyway.
+happy|Gosh, I needed that laugh! My stomach hurts, my mascara's halfway down my face, and I haven't felt this good in ages.
+happy|You got the part? Oh, well done, you!
+happy|The physio says I can start jogging again. Only ten minutes at a time, but still, ten glorious, sweaty, wonderful minutes!
+happy|Guess whose drawing's on the cover of the school calendar? Mine!
+happy|Breakfast on the balcony, bare feet, a bowl of cherries, and the whole city still asleep. If I were a cat, I'd be purring.
+happy|Best soup ever, hands down!
+happy|My quiet little student, the one who never raises her hand, stood up today and read her poem out loud. Beautifully! I had to bite my lip so I wouldn't cheer.
+happy|I've been invited to a tea party by a five year old, and I'm told there'll be a llama.
+happy|Ta-da! It's a bookshelf! It's straight, it's sturdy, and there are only two screws left over, which I'm choosing not to think about.
+happy|What a treat to see you two together again!
+happy|I've got my appetite back, I've got my voice back, and as of this afternoon I've got my bicycle back too. Things are really looking up!
+happy|Fluffy towels! Little soaps! I love hotels!
+happy|This view never gets old. The rooftops, the swallows, the sun going down behind the cathedral, all of it. We're so lucky, aren't we?
+happy|I can wiggle my toes again! The cast is off!
+happy|The whole village turned out to help us rebuild the barn, and by sunset there was a roof on it, and somebody's uncle was playing the fiddle.
+happy|Well, that's just made my year!
+happy|She fell asleep holding my finger. I can't feel my arm, and I couldn't be happier.
+happy|I'm so chuffed with this haircut that I keep checking myself out in shop windows. Bakery, bank, butcher, doesn't matter. Hello, gorgeous!
+happy|Peace and quiet, a good book, and a bag of salted peanuts. Perfect evening.
+excited|Turn around, turn around, he's right behind you! The astronaut! The actual astronaut! Oh, I had a question ready and now I can't remember it!
+excited|All aboard! Next stop, the North Pole!
+excited|I nailed the landing! Did you get it on video? Please tell me you got it on video!
+excited|You want me to be your maid of honor? Me? Yes! Oh, yes, of course! I've already got ideas! I've got so many ideas, I've had a folder since we were twelve!
+excited|Fire up the grill, they're here!
+excited|I just saw the trailer, and there's a dragon, and a train heist, and she's back! She's back from the dead! I've watched it six times since breakfast!
+excited|The volcano's glowing! You can see it from the beach, bright orange, all the way down the side!
+excited|New record! New record! New record!
+excited|Wake up, sleepyhead, it's market day! If we get there before six, we can have our pick of the puppies, I mean pumpkins. Pumpkins! Fine, maybe puppies!
+excited|She's going for the triple jump! Oh, she landed it! She landed it!
+excited|I found buried treasure! Okay, it's a rusty tin with four marbles and a button, but somebody buried it, and I'm the one who dug it up!
+excited|Ooh, unwrap mine first!
+excited|This is it, this is the street from the book! There's the blue shutters, there's the fountain, and I'm standing in it! Well, not in the fountain. Not yet!
+excited|Do you hear that buzzing? It's flying! My little drone's flying!
+excited|We're going to need more chairs! I thought maybe ten people would come to the reading, and there's a line all the way around the corner, in the rain!
+excited|Strike! Three in a row, baby!
+sad|I kept the ticket from our first concert in the back of my phone case. I found it tonight, and the ink's almost gone. You can only just read the date.
+sad|The rabbit's hutch is empty. I haven't told the kids yet.
+sad|I used to know all of your freckles by heart, and now I couldn't even tell you where you live.
+sad|Leave it. It can't be mended.
+sad|It was supposed to be our year. We'd circled the date, we'd booked the hall, and now I'm phoning everybody one by one to say, sorry, it's off.
+sad|She just stopped writing back.
+sad|My teacher believed in me more than anybody ever has, and I never once told her. I read about the funeral in the newspaper.
+sad|There's no one to cheer for me out there. I checked.
+sad|He gave my book back with the bookmark still on page ten. I'd told him it was the most important book in my life.
+sad|I'm so tired of being brave.
+sad|When we lost the farm, Dad didn't say a word. He walked the fence one last time, he patted the old gate, and then he got in the truck.
+sad|It rained on your birthday, and I set out a slice of cake anyway.
+sad|I thought the ache would be gone by spring. The snow's melted, the birds are back, everybody's in the park, and I'm still stuck in December.
+sad|Oh... I thought you meant me.
+sad|They've changed the menu, they've changed the music, and your corner table's gone. I don't think I'll go back there again.
+sad|I could've been kinder. That's the thought that keeps me awake.
+tender|Tell you what, let's put the clock in the drawer. No more counting the hours. You sleep when you sleep, and I'll be beside you either way.
+tender|Mind the puddle, darling. Take my arm.
+tender|You looked so small in that hospital bed, and so fierce. I held your hand all night, and I told you every story I know. I think you heard me.
+tender|I'll always pick up when it's you.
+tender|The baby has your chin, your grandmother's ears, and absolutely everybody's heart.
+tender|Bless you, sweetheart. Here's a tissue.
+tender|Growing up is hard work, isn't it? You don't have to do it all today. Come and be little for a while, there's space on my lap.
+tender|You read to me when my eyes were bad, so now it's my turn. Which chapter were we on?
+tender|I know the house feels strange tonight. Every new house creaks a bit. By next week you'll know all its noises by name, and it'll feel like yours.
+tender|Shh, shh, shh. Mama's here.
+tender|I baked you a loaf. I didn't know what to say, and I'm better with bread than I am with words.
+tender|You taught me how to tie my shoes, how to whistle, and how to say sorry properly. Let me do up your coat, Grandpa. It's my pleasure.
+tender|There's no hurry to be happy again. It'll find you, I promise, and it won't mind that you took so long.
+tender|What a good, gentle boy you are.
+tender|I saw you give your sandwich to that man on the steps. You didn't think anyone was looking. Oh, my love, I'm so glad you're my child.
+tender|Close the curtains, get comfy, and let me take care of dinner.
+teasing|Well, well, well. The one who swore he'd never, ever, under any circumstances, get a cat. And what's that on your lap? Is it purring?
+teasing|Cat got your tongue?
+teasing|You're not lazy, you're just energy efficient. Like a fridge. A very handsome fridge that never does the laundry.
+teasing|Ooh, big stretch! All that sitting must've been exhausting.
+teasing|I'll have you know I'm an excellent driver. That mailbox was in a very unreasonable place, and you screamed way louder than it did.
+teasing|Bet you can't catch me!
+teasing|Which face is this, the thinking one or the sneezing one? They're awfully similar on you.
+teasing|You wrote her a poem? You rhymed moon with spoon, didn't you? Oh, you did! You absolutely did! Read it to me this instant.
+teasing|Your turn, unless you'd like to surrender. I accept cash, compliments, and cake.
+teasing|I'm shocked. Shocked! You, forgetting an anniversary? Next you'll tell me water's wet and your sock drawer's a disaster.
+teasing|Aww, look at him, he thinks he's in charge.
+teasing|If I had a nickel for every time you said you knew a guy, I'd have enough to pay a professional. Which, by the way, we now need.
+teasing|Uh oh, here come the finger guns. We've lost him, folks.
+teasing|You do know that singing louder doesn't make it closer to the right note? No, no, carry on, the dogs next door are really enjoying it.
+teasing|Sharing is caring, so hand over the dumplings!
+teasing|You had one job, butterfingers.
+teasing|Oh, I remember your first day. You called the boss mom, you got locked in the supply closet, and you waved at the security camera until lunch.
+teasing|What, this old thing? I only wore it because you said I couldn't pull it off. So go on, tell me. Am I pulling it off?
+teasing|Is it getting warm in here, or is that just you, sweating over a game of dominoes?
+teasing|Fancy seeing you here, at my fridge, at midnight, with my leftover cheesecake. Do you want to explain yourself, or shall I fetch two forks?
+neutral|What I usually do is cook a big pot of beans on Sunday, freeze half of it, and then just make whatever I feel like around that. Tacos, soup, something on toast. It's not very exciting, but it saves me from ordering in every night.
+neutral|I used to work at a planetarium, believe it or not. I sold the tickets, mostly, but on slow days they'd let me run the star show, and I'd sit in the dark with, like, three people and a sleeping toddler.
+neutral|If you're heading into town, the number nine bus is your best bet. It stops right outside the bank, it's got air conditioning, and it only gets crowded around four, when the kids are coming home from school.
+neutral|So the plumber came, looked at the pipe, made that noise they all make, you know, that little whistle through the teeth, and said he'd have to order a part. Which means we're washing dishes in the bathtub until Thursday.
+happy|I was only going in for a loaf of bread, and I came out with a job, a new friend, and a jar of pickled beets. I don't know what it is about today, but I wish I could bottle it and keep it on a shelf.
+happy|You should have been there! Grandpa got up to give a toast, forgot what he wanted to say, and just started singing instead, and one by one the whole room joined in. I'm smiling so hard right now just thinking about it.
+happy|Do you remember that scraggly little lemon tree I rescued from the dumpster? Well, come and look, because it's got a lemon! One single, perfect, bright yellow lemon, and I'm going to make the world's smallest lemonade.
+happy|Oh, I had such a good day. I got lost on purpose, I ate lunch by the canal, a brass band came floating by on a barge, and when I finally got home, you'd already made dinner. How is this my life?
+excited|Okay, okay, don't say anything, just listen! The studio called, they loved the demo, they want the whole album by summer, and they said, and I'm not making this up, they said they've never heard anything like it! Us! They're talking about us!
+excited|We're at the very top, you can see absolutely everything from up here! That's our street, that's the river, that tiny red dot is your car! Oh, it's moving, it's tipping, hold on tight, here we go, here we go, here we go!
+excited|You won't believe this, but the lady at the desk said our room was double-booked, so they're giving us the penthouse! The penthouse! There's a bathtub on the balcony! There's a telescope! I'm jumping on the bed as we speak!
+excited|Five, four, three, look at the sky, look at the sky! Oh, that one's gold! And that one's like a big glittery willow tree! They're getting bigger, they're getting louder, I can feel them in my chest! Don't stop, don't ever stop!
+sad|I found her shopping list in the pocket of that old coat. Eggs, thread, something nice for the kids. That's all it said. And I stood there in the hallway, holding a scrap of paper, and I just... I couldn't put it down.
+sad|I thought if I stayed busy it wouldn't catch up with me. So I cleaned the oven, I sorted the photos, I answered every single email. And then the house was spotless, and there was nothing left to do but miss him.
+sad|You know, I always figured there'd be more time. One more visit, one more phone call, one more argument about how to make gravy. I had it all planned for the spring, and she didn't make it to the spring.
+sad|When the bell rang on the last day, everyone ran out cheering, and I stayed behind to stack the chairs. I've taught in that room for thirty-one years. I turned off the lights, and I didn't know where to go.
+tender|I can't promise you it'll be easy, because I don't think it will. But I can promise you clean sheets, a hot meal, and somebody who'll sit up with you when it's three in the morning and everything feels too big.
+tender|Come here, let me fix your collar. There. You look so much like your father did on our wedding day, you know. He was shaking like a leaf too, and he turned out to be the best thing that ever happened to me.
+tender|You don't remember this, but when you were tiny, you'd only settle if I walked you up and down by the window. So we'd go back and forth, back and forth, and I'd tell you the name of every star I knew.
+tender|I know you think you let everybody down, but that isn't what I saw. I saw someone who was exhausted, and frightened, and who showed up anyway. So let's get you fed, let's get you warm, and we'll worry about the rest later.
+teasing|Oh, this is delicious. You told everybody you hated karaoke, you hid behind the coat rack, you faked a sore throat, and now it's two in the morning and I can't get the microphone out of your hand. Any requests, superstar?
+teasing|Let's review, shall we? You were going to paint one wall. One. And now there's paint on the ceiling, there's paint on the dog, and unless I'm mistaken, you've got a perfect little blue handprint on your own backside. Magnificent work.
+teasing|So let me see if I've got this. You saw a tiny lizard, you screamed, you jumped on the table, and you threw your sandwich at it. And now the lizard's got a free lunch, and you're still up there. My hero!
+teasing|You know I can tell when you're bluffing, right? Your left eyebrow goes up, you start humming, and you suddenly get very interested in your drink. Look, there it goes! There goes the eyebrow! Oh, I'm going to enjoy taking all of your chips.

@@ -1,0 +1,33 @@
+﻿{
+    "_note":  "Defaults for the voice. Anything left out uses the value in engine.py (DEFAULTS). null for a fine_ setting means: same as the main one.",
+    "mood":  "neutral",
+    "threads":  0,
+    "temperature":  0.85,
+    "top_p":  0.9,
+    "top_k":  50,
+    "fine_temperature":  0.72,
+    "fine_top_p":  0.85,
+    "fine_top_k":  40,
+    "stop_temperature":  1.0,
+    "first_chunk_seconds":  6.0,
+    "chunk_seconds":  12.0,
+    "longest_chunk_seconds":  18.0,
+    "pause_sentence":  0.32,
+    "pause_comma":  0.14,
+    "pause_paragraph":  0.65,
+    "retries":  2,
+    "too_short":  0.4,
+    "too_long":  2.2,
+    "too_long_extra":  1.5,
+    "loudness":  0.09,
+    "even_loudness":  true,
+    "reference":  "",
+    "by_mood":  {
+                    "whisper":  {
+                                    "loudness":  0.05
+                                }
+                },
+    "by_language":  {
+
+                    }
+}
