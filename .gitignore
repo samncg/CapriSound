@@ -11,6 +11,7 @@ listen/
 *.npz
 *.npy
 *.wav
+!big/refs/*.wav
 *.flac
 
 # Keep only small showcase demo samples in examples/samples/

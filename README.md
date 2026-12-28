@@ -25,8 +25,9 @@ Listen directly to the exported compact ONNX model and full-precision showcase:
 
 | Sample | Source | Languages & Moods |
 |---|---|---|
-| [`examples/samples/onnx_demo.mp3`](examples/samples/onnx_demo.mp3) | **Exported ONNX** (`voice.onnx` 125 MB + `sound.onnx` 13.3 MB, CPU) | EN (*teasing*, *tender*), JA (*teasing*), ZH (*excited*) |
-| [`examples/samples/showcase_en_ja_zh.mp3`](examples/samples/showcase_en_ja_zh.mp3) | **PyTorch** (`v3s3` + `codec_v3_plus`, 48 kHz) | 9 expressive lines across EN, JA, and ZH |
+| [`examples/samples/big_model_demo.mp3`](examples/samples/big_model_demo.mp3) | **Big Model (GPU)** (`VoxCPM2` + `lora_v3_150.pt` 0.5×, `cont` mode) | 8 ultra-natural EN / JA / ZH lines (zero roboticness, `cdist 0.64`) |
+| [`examples/samples/onnx_demo.mp3`](examples/samples/onnx_demo.mp3) | **Compact ONNX (CPU)** (`voice.onnx` 125 MB + `sound.onnx` 13.3 MB) | EN (*teasing*, *tender*), JA (*teasing*), ZH (*excited*) |
+| [`examples/samples/showcase_en_ja_zh.mp3`](examples/samples/showcase_en_ja_zh.mp3) | **Small PyTorch** (`v3s3` + `codec_v3_plus`, 48 kHz) | 9 expressive lines across EN, JA, and ZH |
 
 <details>
 <summary>Transcripts of <code>onnx_demo.mp3</code></summary>
@@ -166,6 +167,28 @@ with urllib.request.urlopen(req) as resp:
 
 ```bash
 python app/bench.py --threads-list 1,2,4
+```
+
+---
+
+## Big Model (Maximum Naturalness — GPU)
+
+If you have a GPU (or Google Colab) and want **maximum studio-grade naturalness with zero small-codec artifacts**, use the **Big Model** (`VoxCPM2` + our 36 MB `lora_v3_150.pt` at `0.5×` strength in prompt-continuation mode):
+
+- **Likeness to reference:** EN **0.727** · JA **0.544** · ZH **0.749** (colour distance **0.64** — tighter than real recordings)
+- **Listen first:** [`examples/samples/big_model_demo.mp3`](examples/samples/big_model_demo.mp3)
+
+```bash
+# 1. Install GPU dependencies
+pip install -r big/requirements_big.txt
+
+# 2. Download lora_v3_150.pt from GitHub Releases into big/
+#    (the public openbmb/VoxCPM2 base model downloads automatically on first run)
+
+# 3. Synthesize 48 kHz WAVs
+python big/say_big.py "Hey, sleeping beauty, the movie ended an hour ago." --mood teasing -o big_en.wav
+python big/say_big.py "あらら、また傘忘れたの？私がいないとダメなんだから。" --mood teasing -o big_ja.wav
+python big/say_big.py "快看，旭日从海面上跳出来了！整片云都变成了橘红色，太绚丽了！" --mood excited -o big_zh.wav
 ```
 
 ---

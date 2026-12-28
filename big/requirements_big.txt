@@ -1,0 +1,6 @@
+torch>=2.2
+voxcpm==2.0.3
+huggingface_hub>=0.25
+numpy>=1.24
+scipy>=1.11
+soundfile>=0.12
